@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE address form: English and Arabic, no postal code · uae-address-kit</title>
+<meta name="description" content="A working address form for the United Arab Emirates in English and Arabic: emirate, area, Makani, P.O. Box, no postal code, and the same address in the field names of Stripe, PayPal, Shopify, WooCommerce and others.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://taza-ae.github.io/uae-address-kit/">
+<style>
+:root{
+  --bg:#f4f8f9;--card:#ffffff;--ink:#0f2a3d;--soft:#4d6878;--line:#cfdde3;--field:#ffffff;
+  --accent:#0b6e63;--accent-ink:#ffffff;--tint:#e3f4f0;--bad:#b3261e;--bad-tint:#fdecea;--warn:#8a5a00;--warn-tint:#fff4d9;
+  --code:#0f2a3d;--code-bg:#eef4f6;--focus:#0b57d0;--r:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Geeza Pro","Tahoma",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#081a26;--card:#0f2a3d;--ink:#eaf4f6;--soft:#9db8c4;--line:#27475b;--field:#0b2231;
+  --accent:#7fd6c2;--accent-ink:#06231f;--tint:#12384a;--bad:#ffb4ab;--bad-tint:#41110e;--warn:#ffd27a;--warn-tint:#3a2c08;
+  --code:#d9ecef;--code-bg:#0b2231;--focus:#9ec5ff;
+}}
+:root[data-theme=dark]{
+  --bg:#081a26;--card:#0f2a3d;--ink:#eaf4f6;--soft:#9db8c4;--line:#27475b;--field:#0b2231;
+  --accent:#7fd6c2;--accent-ink:#06231f;--tint:#12384a;--bad:#ffb4ab;--bad-tint:#41110e;--warn:#ffd27a;--warn-tint:#3a2c08;
+  --code:#d9ecef;--code-bg:#0b2231;--focus:#9ec5ff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font)}
+a{color:var(--accent)}
+.wrap{max-width:1060px;margin:0 auto;padding:16px 16px 48px}
+header.top{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:4px 0 14px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--accent)}
+.tools{display:flex;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.seg button{appearance:none;border:0;background:transparent;color:var(--soft);font:600 14px/1 var(--font);padding:10px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.icon{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);width:40px;height:40px;border-radius:999px;cursor:pointer;font-size:17px;line-height:1}
+h1{font-size:clamp(26px,6.2vw,40px);line-height:1.12;letter-spacing:-.025em;margin:8px 0 8px}
+.lede{color:var(--soft);margin:0 0 18px;max-width:62ch}
+.grid{display:grid;gap:18px}
+@media (min-width:900px){.grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}.side{position:sticky;top:16px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card h2{font-size:18px;margin:0 0 12px;letter-spacing:-.01em}
+.row{margin:0 0 16px}
+label,.label{display:block;font-weight:650;font-size:15px;margin:0 0 6px}
+.opt{font-weight:400;color:var(--soft);font-size:13px;margin-inline-start:6px}
+.hint{color:var(--soft);font-size:13.5px;margin:6px 0 0}
+input,select,textarea{width:100%;font:16px/1.3 var(--font);color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:10px;padding:12px;min-height:48px}
+textarea{min-height:84px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--soft) 50%),linear-gradient(135deg,var(--soft) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 14px) 21px;background-size:6px 6px;background-repeat:no-repeat;padding-inline-end:38px}
+[dir=rtl] select{background-position:14px 21px,20px 21px}
+/* codes stay in typing order even in Arabic digits, whose groups a browser would otherwise swap */
+input[dir=ltr]{text-align:left;unicode-bidi:bidi-override}
+[dir=rtl] input[dir=ltr]{text-align:right}
+:is(input,select,textarea,button,a,summary):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+[aria-invalid=true]{border-color:var(--bad);background:var(--bad-tint)}
+.err{color:var(--bad);font-size:14px;font-weight:600;margin:6px 0 0;display:flex;gap:6px;align-items:flex-start}
+.err::before{content:"!";flex:none;width:18px;height:18px;border-radius:50%;background:var(--bad);color:var(--card);font-size:12px;line-height:18px;text-align:center;margin-top:1px}
+.two{display:grid;gap:0 14px}
+@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.note{background:var(--tint);border-radius:12px;padding:14px;margin:4px 0 16px}
+.note strong{display:block;margin-bottom:2px}
+.note p{margin:0;color:var(--ink);font-size:14.5px}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-weight:500;font-size:14.5px}
+.check input{width:22px;height:22px;min-height:0;flex:none;margin:1px 0 0;accent-color:var(--accent)}
+.summary{border:1.5px solid var(--bad);background:var(--bad-tint);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.summary h3{margin:0 0 6px;font-size:15px;color:var(--bad)}
+.summary ul{margin:0;padding-inline-start:20px}
+.summary a{color:var(--ink)}
+.warnbox{border:1.5px solid var(--warn);background:var(--warn-tint);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:14.5px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{appearance:none;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font:700 16px/1 var(--font);padding:15px 20px;min-height:50px;cursor:pointer;flex:1 1 180px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);flex:0 1 auto;font-weight:600}
+.empty{color:var(--soft);text-align:center;padding:26px 8px}
+.empty svg{display:block;margin:0 auto 10px;opacity:.75}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button{appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--soft);border-radius:999px;font:600 14px/1 var(--font);padding:9px 13px;min-height:38px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+pre{margin:0;background:var(--code-bg);color:var(--code);border-radius:12px;padding:14px;font:13.5px/1.55 var(--mono);overflow:auto;white-space:pre-wrap;word-break:break-word;direction:ltr;text-align:left}
+.label-out{border:1.5px dashed var(--line);border-radius:12px;padding:16px;font-size:16px;line-height:1.7}
+.label-out + .label-out{margin-top:10px}
+.label-out div:first-child{font-weight:700}
+.sel{display:flex;gap:8px;align-items:center;margin:0 0 10px}
+.sel label{margin:0;white-space:nowrap}
+.sel select{min-height:42px;padding:8px 12px;background-position:calc(100% - 20px) 18px,calc(100% - 14px) 18px}
+[dir=rtl] .sel select{background-position:14px 18px,20px 18px}
+.meta{color:var(--soft);font-size:13.5px;margin:10px 0 0}
+.changes{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px;color:var(--soft)}
+.changes li{padding:3px 0}
+.changes li::before{content:"✓ ";color:var(--accent);font-weight:700}
+footer{color:var(--soft);font-size:14px;margin-top:26px;display:grid;gap:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.card,input,select,textarea{transition:background-color .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="https://taza.ae/" aria-label="taza.ae">taza<span>.ae</span></a>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Language / اللغة">
+        <button type="button" id="lang-en" aria-pressed="true" lang="en">English</button>
+        <button type="button" id="lang-ar" aria-pressed="false" lang="ar">العربية</button>
+      </div>
+      <button type="button" class="icon" id="theme" aria-label="Dark mode">◐</button>
+    </div>
+  </header>
+
+  <main>
+    <h1 id="t-title"></h1>
+    <p class="lede" id="t-lede"></p>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="t-form">
+        <h2 id="t-form"></h2>
+        <form id="form" novalidate>
+          <div id="summary" class="summary" role="alert" tabindex="-1" hidden></div>
+          <div id="fields"></div>
+          <div class="note" id="postal-note">
+            <strong id="t-postal-title"></strong>
+            <p id="t-postal-text"></p>
+            <label class="check"><input type="checkbox" id="force"> <span id="t-force"></span></label>
+          </div>
+          <div class="actions">
+            <button class="btn" type="submit" id="t-submit"></button>
+            <button class="btn ghost" type="button" id="t-example"></button>
+            <button class="btn ghost" type="reset" id="t-reset"></button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card side" aria-labelledby="t-result" aria-live="polite">
+        <h2 id="t-result" tabindex="-1"></h2>
+        <div id="out"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div id="t-foot"></div>
+    <div><a href="https://github.com/taza-ae/uae-address-kit">github.com/taza-ae/uae-address-kit</a> · npm <code>uae-address-kit</code> · PyPI <code>uae-address-kit</code></div>
+  </footer>
+</div>
+
+<script type="module">
+import { areas, formFields, formatAddress, message, platforms, postalCodeNote, toPlatform, validateAddress } from "./lib/index.js";
+
+const T = {
+  en: {
+    title: "A UAE address form that does not ask for a postal code",
+    lede: "English and Arabic, right-to-left done properly, areas of all seven emirates, and the same address in the field names of the shop and payment systems you send it to. Everything runs in your browser; nothing is sent anywhere.",
+    form: "Delivery address", result: "What your system gets", submit: "Check the address", example: "Fill an example", reset: "Clear",
+    postalTitle: "No postal code", force: "My checkout or payment system refuses an empty postal code",
+    optional: "optional", summary: "Please correct the following", empty: "Fill in the form and press “Check the address”. The cleaned address, a printable label and ready payloads appear here.",
+    tabs: { stored: "Stored", label: "Label", payload: "Payload" }, system: "System", sends: "Postal code sent", nothing: "nothing", cleaned: "Cleaned on the way",
+    foot: "Source: Taza (https://taza.ae), uae-address-kit. Code MIT, texts CC BY 4.0. Area names come from official open data; see SOURCES.md.",
+    theme: "Switch between light and dark",
+    change: { country_recognised: "Country written as AE", emirate_recognised: "Emirate turned into its ISO code", emirate_from_city: "Emirate taken from the city box", emirate_from_area: "Emirate taken from the area box", city_same_as_emirate: "City dropped: it repeats the emirate", area_recognised: "Area spelled as in the official list", phone_formatted: "Phone written in international form", makani_formatted: "Makani number grouped 5 + 5", po_box_formatted: "P.O. Box reduced to its number", postal_code_placeholder_removed: "Stand-in postal code removed" },
+  },
+  ar: {
+    title: "نموذج عنوان إماراتي لا يطلب الرمز البريدي",
+    lede: "بالعربية والإنجليزية، مع اتجاه صحيح من اليمين إلى اليسار، ومناطق الإمارات السبع، والعنوان نفسه بأسماء الحقول التي تطلبها أنظمة المتاجر والدفع. كل شيء يعمل داخل متصفحك ولا يُرسل أي شيء إلى أي مكان.",
+    form: "عنوان التوصيل", result: "ما يستلمه نظامك", submit: "تحقق من العنوان", example: "املأ مثالاً", reset: "مسح",
+    postalTitle: "لا يوجد رمز بريدي", force: "نظام الدفع أو المتجر لدي يرفض ترك الرمز البريدي فارغاً",
+    optional: "اختياري", summary: "يرجى تصحيح ما يلي", empty: "املأ النموذج ثم اضغط «تحقق من العنوان». سيظهر هنا العنوان بعد تنظيفه، وملصق قابل للطباعة، وبيانات جاهزة للأنظمة.",
+    tabs: { stored: "المخزَّن", label: "الملصق", payload: "البيانات" }, system: "النظام", sends: "الرمز البريدي المرسل", nothing: "لا شيء", cleaned: "تم تنظيفه تلقائياً",
+    foot: "المصدر: Taza (https://taza.ae)، uae-address-kit. الشيفرة برخصة MIT والنصوص برخصة CC BY 4.0. أسماء المناطق من بيانات رسمية مفتوحة؛ انظر SOURCES.md.",
+    theme: "التبديل بين الوضع الفاتح والداكن",
+    change: { country_recognised: "كُتبت الدولة بالرمز AE", emirate_recognised: "حُوّلت الإمارة إلى رمز ISO", emirate_from_city: "أُخذت الإمارة من خانة المدينة", emirate_from_area: "أُخذت الإمارة من خانة المنطقة", city_same_as_emirate: "حُذفت المدينة لأنها تكرر اسم الإمارة", area_recognised: "كُتبت المنطقة كما في القائمة الرسمية", phone_formatted: "كُتب الهاتف بالصيغة الدولية", makani_formatted: "قُسّم رقم مكاني إلى 5 + 5", po_box_formatted: "اختُصر صندوق البريد إلى رقمه", postal_code_placeholder_removed: "أُزيل الرمز البريدي الوهمي" },
+  },
+};
+const EXAMPLE = {
+  en: { recipient: "Sara Ahmed", phone: "050 123 4567", emirate: "AE-DU", area: "jumeirah village circle", street: "Street 12", building: "Palm View Tower", unit: "Flat 1203", landmark: "the community park", makani: "1234567890" },
+  ar: { recipient: "سارة أحمد", phone: "٠٥٠ ١٢٣ ٤٥٦٧", emirate: "AE-SH", area: "المجاز", building: "برج النخيل", unit: "شقة ١٢٠٣", landmark: "الحديقة العامة" },
+};
+const LTR = new Set(["phone", "makani", "po_box", "postal_code"]);
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v !== undefined && v !== false) n.setAttribute(k, v === true ? "" : v);
+  for (const k of kids) n.append(k);
+  return n;
+};
+
+const state = { lang: "en", values: {}, errors: [], warnings: [], result: null, tab: "stored", platform: "stripe", checked: false };
+
+function readValues() {
+  for (const input of $("fields").querySelectorAll("[name]")) state.values[input.name] = input.value;
+}
+
+function renderForm() {
+  const t = T[state.lang];
+  const box = $("fields");
+  box.textContent = "";
+  const fields = formFields({ lang: state.lang, emirate: state.values.emirate || "", postalCode: $("force").checked });
+  let pair = null;
+  for (const f of fields) {
+    const id = `f-${f.name}`;
+    const describe = [];
+    const row = el("div", { class: "row" });
+    const label = el("label", { for: id }, f.label);
+    if (!f.required) label.append(el("span", { class: "opt" }, t.optional));
+    row.append(label);
+    let input;
+    const common = { id, name: f.name, autocomplete: f.autocomplete, required: f.required, maxlength: f.maxlength, inputmode: f.inputmode, placeholder: f.placeholder };
+    if (f.type === "select") {
+      input = el("select", common, el("option", { value: "" }, f.prompt ?? ""));
+      for (const o of f.options) input.append(el("option", { value: o.value }, o.label));
+    } else if (f.type === "textarea") input = el("textarea", { ...common, rows: 2, dir: "auto" });
+    else input = el("input", { ...common, type: f.type === "tel" ? "tel" : "text", dir: LTR.has(f.name) ? "ltr" : "auto", list: f.list ? "areas-list" : undefined });
+    input.value = state.values[f.name] ?? "";
+    row.append(input);
+    const hintText = f.hint ?? f.note;
+    if (hintText) {
+      row.append(el("p", { class: "hint", id: `${id}-hint` }, hintText));
+      describe.push(`${id}-hint`);
+    }
+    const mine = state.errors.filter((e) => e.field === f.name);
+    if (mine.length) {
+      input.setAttribute("aria-invalid", "true");
+      row.append(el("p", { class: "err", id: `${id}-err` }, mine.map((e) => message(e.code, state.lang)).join(" ")));
+      describe.unshift(`${id}-err`);
+    }
+    if (describe.length) input.setAttribute("aria-describedby", describe.join(" "));
+    if (f.name === "building" || f.name === "makani") {
+      pair = el("div", { class: "two" }, row);
+      box.append(pair);
+    } else if (pair && (f.name === "unit" || f.name === "po_box")) {
+      pair.append(row);
+      pair = null;
+    } else {
+      pair = null;
+      box.append(row);
+    }
+  }
+  const list = el("datalist", { id: "areas-list" });
+  const seen = new Set();
+  for (const a of state.values.emirate ? areas(state.values.emirate) : []) {
+    for (const name of state.lang === "ar" ? [a.ar, a.also_ar] : [a.en, a.also_en]) {
+      if (name && !seen.has(name)) {
+        seen.add(name);
+        list.append(el("option", { value: name }));
+      }
+    }
+  }
+  box.append(list);
+}
+
+function renderSummary(focus) {
+  const box = $("summary");
+  box.textContent = "";
+  box.hidden = state.errors.length === 0;
+  if (box.hidden) return;
+  box.append(el("h3", {}, T[state.lang].summary));
+  const ul = el("ul");
+  const labels = Object.fromEntries(formFields({ lang: state.lang, postalCode: true }).map((f) => [f.name, f.label]));
+  for (const e of state.errors) {
+    ul.append(el("li", {}, el("a", { href: `#f-${e.field}` }, `${labels[e.field] ?? e.field}: ${message(e.code, state.lang)}`)));
+  }
+  box.append(ul);
+  if (focus) box.focus();
+}
+
+function renderOut() {
+  const t = T[state.lang];
+  const out = $("out");
+  out.textContent = "";
+  if (!state.result || !state.result.valid) {
+    const empty = el("div", { class: "empty" });
+    empty.innerHTML = '<svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true"><rect x="8" y="14" width="40" height="30" rx="5" stroke="currentColor" stroke-width="2"/><path d="M8 20l20 13 20-13" stroke="currentColor" stroke-width="2"/></svg>';
+    empty.append(t.empty);
+    out.append(empty);
+    return;
+  }
+  const a = state.result.address;
+  for (const w of state.result.warnings) out.append(el("div", { class: "warnbox" }, message(w.code, state.lang)));
+  const tabs = el("div", { class: "tabs", role: "group", "aria-labelledby": "t-result" });
+  for (const key of ["stored", "label", "payload"]) {
+    const b = el("button", { type: "button", "aria-pressed": String(state.tab === key) }, t.tabs[key]);
+    b.addEventListener("click", () => { state.tab = key; renderOut(); });
+    tabs.append(b);
+  }
+  out.append(tabs);
+  if (state.tab === "stored") {
+    out.append(el("pre", {}, JSON.stringify(Object.fromEntries(Object.entries(a).filter(([, v]) => v !== "")), null, 2)));
+    const done = state.result.changes.filter((c) => t.change[c.code]);
+    if (done.length) {
+      out.append(el("p", { class: "meta" }, t.cleaned));
+      out.append(el("ul", { class: "changes" }, ...done.map((c) => el("li", {}, t.change[c.code]))));
+    }
+  } else if (state.tab === "label") {
+    for (const lang of state.lang === "ar" ? ["ar", "en"] : ["en", "ar"]) {
+      out.append(el("div", { class: "label-out", lang, dir: lang === "ar" ? "rtl" : "ltr" },
+        ...formatAddress(a, { lang, phone: true }).map((line) => el("div", { dir: "auto" }, line))));
+    }
+  } else {
+    const select = el("select", { id: "platform" });
+    for (const p of platforms().filter((x) => x.has_payload)) select.append(el("option", { value: p.id }, p.name));
+    select.value = state.platform;
+    select.addEventListener("change", () => { state.platform = select.value; renderOut(); });
+    out.append(el("div", { class: "sel" }, el("label", { for: "platform" }, t.system), select));
+    const forced = $("force").checked;
+    const payload = toPlatform(a, state.platform, { lang: state.lang, postalCode: forced ? "placeholder" : "auto" });
+    out.append(el("pre", {}, JSON.stringify(payload, null, 2)));
+    const sent = JSON.stringify(payload).match(/"(?:zip|postcode|postal_code|postalCode)":"([^"]*)"/);
+    const p = platforms().find((x) => x.id === state.platform);
+    out.append(el("p", { class: "meta" }, `${t.sends}: ${sent ? sent[1] : t.nothing}`));
+    out.append(el("p", { class: "meta", lang: "en", dir: "ltr" }, p.note));
+  }
+}
+
+function renderText() {
+  const t = T[state.lang];
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
+  $("lang-en").setAttribute("aria-pressed", String(state.lang === "en"));
+  $("lang-ar").setAttribute("aria-pressed", String(state.lang === "ar"));
+  $("t-title").textContent = t.title;
+  $("t-lede").textContent = t.lede;
+  $("t-form").textContent = t.form;
+  $("t-result").textContent = t.result;
+  $("t-submit").textContent = t.submit;
+  $("t-example").textContent = t.example;
+  $("t-reset").textContent = t.reset;
+  $("t-postal-title").textContent = t.postalTitle;
+  $("t-postal-text").textContent = postalCodeNote(state.lang);
+  $("t-force").textContent = t.force;
+  $("t-foot").textContent = t.foot;
+  $("theme").setAttribute("aria-label", t.theme);
+}
+
+function renderAll(focusSummary = false) {
+  renderText();
+  renderForm();
+  renderSummary(focusSummary);
+  renderOut();
+}
+
+function check(focus) {
+  readValues();
+  state.checked = true;
+  state.result = validateAddress(state.values, { require: ["recipient", "phone"] });
+  const order = formFields({ postalCode: true }).map((f) => f.name);
+  state.errors = [...state.result.errors].sort((a, b) => order.indexOf(a.field) - order.indexOf(b.field));
+  renderAll(focus && state.errors.length > 0);
+  if (focus && !state.errors.length) $("t-result").focus();
+}
+
+$("form").addEventListener("submit", (ev) => { ev.preventDefault(); check(true); });
+$("form").addEventListener("reset", () => {
+  state.values = {}; state.errors = []; state.result = null; state.checked = false;
+  setTimeout(() => renderAll(), 0);
+});
+$("fields").addEventListener("change", (ev) => {
+  readValues();
+  if (ev.target.name === "emirate") {
+    if (state.checked) check(false);
+    else renderForm();
+    $("f-emirate").focus();
+  } else if (state.checked) {
+    const name = ev.target.name;
+    check(false);
+    $(`f-${name}`)?.focus();
+  }
+});
+$("force").addEventListener("change", () => { readValues(); if (state.checked) check(false); else renderForm(); });
+$("t-example").addEventListener("click", () => { state.values = { ...EXAMPLE[state.lang] }; state.errors = []; renderForm(); check(true); });
+for (const lang of ["en", "ar"]) $(`lang-${lang}`).addEventListener("click", () => { readValues(); state.lang = lang; renderAll(); });
+$("theme").addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = dark ? "light" : "dark";
+});
+$("summary").addEventListener("click", (ev) => {
+  const a = ev.target.closest("a");
+  if (!a) return;
+  ev.preventDefault();
+  $(a.getAttribute("href").slice(1))?.focus();
+});
+
+const q = new URLSearchParams(location.search);
+if (q.get("lang") === "ar") state.lang = "ar";
+if (q.get("theme") === "dark" || q.get("theme") === "light") document.documentElement.dataset.theme = q.get("theme");
+renderAll();
+if (q.get("example")) { state.values = { ...EXAMPLE[state.lang] }; renderForm(); check(false); }
+if (q.get("errors")) { state.values = { phone: "050 123", emirate: "", makani: "123" }; renderForm(); check(false); }
+if (q.get("tab")) { state.tab = q.get("tab"); renderOut(); }
+</script>
+<noscript><p style="padding:16px">This demo needs JavaScript. The form fields, labels and rules are in the repository as plain JSON.</p></noscript>
+</body>
+</html>

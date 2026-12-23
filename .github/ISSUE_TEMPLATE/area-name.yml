@@ -1,0 +1,24 @@
+name: Area name
+description: An area name is wrong or missing
+body:
+  - type: input
+    id: emirate
+    attributes:
+      label: Emirate
+      description: One of the seven
+    validations:
+      required: true
+  - type: textarea
+    id: name
+    attributes:
+      label: The name
+      description: In English and in Arabic if you can
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A municipality, statistics office or open data page
+    validations:
+      required: true

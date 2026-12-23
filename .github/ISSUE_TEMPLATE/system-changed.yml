@@ -1,0 +1,24 @@
+name: Shop or payment system
+description: A system behaves differently from PLATFORMS.md, or is missing
+body:
+  - type: input
+    id: system
+    attributes:
+      label: System and version
+      description: For example WooCommerce 10.4
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What it does with a UAE address
+      description: Is the postal code asked, optional or refused; are the emirates listed
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where you saw it
+      description: Documentation, source code, or a test shop
+    validations:
+      required: true

@@ -1,0 +1,72 @@
+[
+  {
+    "country_id": "AE",
+    "code": "AZ",
+    "iso": "AE-AZ",
+    "default_name": "Abu Dhabi",
+    "names": {
+      "en_US": "Abu Dhabi",
+      "ar_SA": "أبوظبي"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "DU",
+    "iso": "AE-DU",
+    "default_name": "Dubai",
+    "names": {
+      "en_US": "Dubai",
+      "ar_SA": "دبي"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "SH",
+    "iso": "AE-SH",
+    "default_name": "Sharjah",
+    "names": {
+      "en_US": "Sharjah",
+      "ar_SA": "الشارقة"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "AJ",
+    "iso": "AE-AJ",
+    "default_name": "Ajman",
+    "names": {
+      "en_US": "Ajman",
+      "ar_SA": "عجمان"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "UQ",
+    "iso": "AE-UQ",
+    "default_name": "Umm Al Quwain",
+    "names": {
+      "en_US": "Umm Al Quwain",
+      "ar_SA": "أم القيوين"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "RK",
+    "iso": "AE-RK",
+    "default_name": "Ras Al Khaimah",
+    "names": {
+      "en_US": "Ras Al Khaimah",
+      "ar_SA": "رأس الخيمة"
+    }
+  },
+  {
+    "country_id": "AE",
+    "code": "FU",
+    "iso": "AE-FU",
+    "default_name": "Fujairah",
+    "names": {
+      "en_US": "Fujairah",
+      "ar_SA": "الفجيرة"
+    }
+  }
+]

@@ -55,3 +55,9 @@ test("a field named like an object method is not read from the prototype", () =>
   const r = lib.normalizeAddress(Object.create({ emirate: "Dubai" }));
   assert.equal(r.address.emirate, "");
 });
+
+test("the typings declare every export and nothing else", () => {
+  const dts = readFileSync(new URL("../src/index.d.ts", import.meta.url), "utf8");
+  const declared = [...dts.matchAll(/^export (?:function|const) (\w+)/gm)].map((m) => m[1]);
+  assert.deepEqual([...new Set(declared)].sort(), Object.keys(lib).sort());
+});

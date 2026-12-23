@@ -131,8 +131,8 @@ behind each line.
 ```js
 formFields({ lang: "ar", emirate: "AE-DU" });
 // [{ name: "recipient", label: "الاسم الكامل", type: "text", autocomplete: "name", required: true, maxlength: 100 }, ...]
-areas("Sharjah");                  // [{ en: "Sharjah City", ar: "مدينة الشارقة", level: "municipality", ... }, ...]
-findArea("البرشاء الأولى", "دبي");   // { en: "Al Barsha First", ar: "البرشاء الاولى", emirate: "AE-DU", matched: "ar", ... }
+areas("Sharjah");                  // [{ en, ar }, ...]: every area we have for the emirate
+findArea("البرشاء الأولى", "دبي");   // { en: "Al Barsha First", ar: "البرشاء الاولى", emirate: "AE-DU", matched: "ar" }
 ```
 
 The Makani field is offered for Dubai only. The area field is free text with suggestions: official lists do not

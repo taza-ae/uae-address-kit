@@ -1,0 +1,9 @@
+{
+  "title": "uae-address-kit: UAE addresses for checkout and sign-up forms",
+  "description": "JavaScript and Python libraries, data and a guide for collecting an address in the United Arab Emirates: no postal code and what to send where one is demanded, the seven emirates and 309 area names in English and Arabic from official open data, phone formats, a bilingual field set, a JSON Schema, mappers to 12 shop and payment systems, and an accessible right-to-left demo form. Source: Taza (https://taza.ae), uae-address-kit.",
+  "upload_type": "software",
+  "creators": [{"name": "Taza"}],
+  "license": "MIT",
+  "keywords": ["UAE", "United Arab Emirates", "Dubai", "address", "postal code", "checkout", "Arabic", "right-to-left", "Makani"],
+  "related_identifiers": [{"identifier": "https://taza.ae/", "relation": "isSupplementTo", "scheme": "url"}]
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), uae-address-kit. If you use this kit in research, please cite it as below."
+type: software
+title: "uae-address-kit: UAE addresses for checkout and sign-up forms"
+abstract: >-
+  JavaScript and Python libraries, data and a guide for collecting an address in the United Arab Emirates: the
+  country has no national postal codes, so the kit never asks for one, removes stand-ins such as 00000, and adds one
+  back only for the systems that refuse an empty value. Includes the seven emirates and 309 area names in English and
+  Arabic from official open data, phone formats, a bilingual field set with error texts, a JSON Schema, mappers to the
+  field names of 12 shop and payment systems, a table of how 22 systems treat a UAE address, and an accessible
+  right-to-left demo form.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://github.com/taza-ae/uae-address-kit"
+repository-code: "https://github.com/taza-ae/uae-address-kit"
+license: MIT
+keywords:
+  - UAE
+  - United Arab Emirates
+  - Dubai
+  - address
+  - postal code
+  - checkout
+  - Arabic
+  - right-to-left
+  - Makani
+  - P.O. Box

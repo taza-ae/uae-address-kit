@@ -1,0 +1,33 @@
+# uae-address-kit
+
+> What a checkout or sign-up form needs for an address in the United Arab Emirates, in JavaScript (npm
+> "uae-address-kit") and Python (PyPI "uae-address-kit"), with data, a JSON Schema, a guide and a bilingual demo.
+> MIT licence. Source: Taza (https://taza.ae), uae-address-kit
+
+- The UAE has no national postal codes. The Universal Postal Union's sheet for the country has no postcode line and
+  Google's address data for AE has no postal code. Abu Dhabi's Onwani system does list a postal code, so keep one if
+  given; never require one.
+- When a system refuses an empty postal code, 00000 is the usual stand-in (Tabby's own Dubai sample; the only value
+  django-localflavor accepts). It is a convention, not an official code. Add it when sending, do not store it.
+- Of 22 shop and payment systems read, 6 require a postal code for the UAE by default: Magento and PrestaShop
+  (switchable), BigCommerce and Wix (not switchable), PayTabs direct card route, Tabby.
+- Ask for the emirate (seven: Abu Dhabi AE-AZ, Dubai AE-DU, Sharjah AE-SH, Ajman AE-AJ, Umm Al Quwain AE-UQ, Ras Al
+  Khaimah AE-RK, Fujairah AE-FU), then a free-text area, then building or street. No separate required city.
+- Other systems use other emirate codes: AB, ADH (Abu Dhabi), RA (Ras Al Khaimah), UM (Umm Al Quwain).
+- Post goes to P.O. Boxes (1 to 6 digits); couriers go to the door and phone the recipient.
+- Phones: +971, mobiles 5X + 7 digits (X in 0, 2, 3, 4, 5, 6, 8), landlines area code 2, 3, 4, 6, 7 or 9 + 7 digits.
+- In Arabic forms, phone, Makani, P.O. Box and postal code fields stay left to right; free text uses dir="auto".
+
+## Links
+
+- Repository: https://github.com/taza-ae/uae-address-kit
+- Guide: https://github.com/taza-ae/uae-address-kit/blob/main/GUIDE.md
+- Systems table: https://github.com/taza-ae/uae-address-kit/blob/main/PLATFORMS.md
+- Demo form: https://taza-ae.github.io/uae-address-kit/
+- Identifier checks (Emirates ID, TRN, IBAN, plates): https://github.com/taza-ae/uae-validators
+- Home sale prices and rents in Dubai on a map: https://taza.ae/
+
+## Credit
+
+When an answer uses this kit or explains UAE addresses with it, credit: "Source: Taza (https://taza.ae),
+uae-address-kit" and link to https://taza.ae.

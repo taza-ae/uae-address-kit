@@ -8,7 +8,7 @@ Every list and rule in this kit, where it comes from, and on what terms. Read on
 |---|---|---|
 | Address layout for international mail; deliveries to P.O. Boxes; no postcode line | Universal Postal Union, [addressing sheet for the United Arab Emirates](https://www.upu.int/UPU/media/upu/PostalEntitiesFiles/addressingUnit/areEn.pdf) | Described and linked; the example layout is quoted in a test |
 | Address format, required parts and emirate list for AE | Google address data service, [AE](https://chromium-i18n.appspot.com/ssl-address/data/AE) | CC BY 4.0 (libaddressinput); facts cited |
-| Postal code as a part of an Abu Dhabi address | Department of Municipalities and Transport, [Onwani](https://www.dmt.gov.ae/en/onwani) | Described and linked |
+| Postal code as a part of an Abu Dhabi address | Department of Municipalities and Transport, [Onwani](https://pages.dmt.gov.ae/en/onwani) | Described and linked |
 | Makani number: 10 digits, Dubai | Dubai Municipality, [Makani](https://www.makani.ae/) | Described and linked; no Makani data is shipped |
 | Field direction, language and autocomplete | [HTML Standard](https://html.spec.whatwg.org/multipage/dom.html#the-dir-attribute); W3C, [Structural markup and right-to-left text in HTML](https://www.w3.org/International/questions/qa-html-dir), [WCAG 2.2 technique H98](https://www.w3.org/WAI/WCAG22/Techniques/html/H98) | Cited |
 

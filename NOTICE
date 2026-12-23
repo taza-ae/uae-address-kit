@@ -1,0 +1,20 @@
+uae-address-kit
+Source: Taza (https://taza.ae), uae-address-kit
+
+Code, schema, demo and test vectors: MIT licence (see LICENSE), copyright Taza.
+Guide, documentation and pictures in img/: CC BY 4.0, Taza.
+
+Area names in data/areas/ come from official open data and keep their publishers' terms:
+
+- Dubai: Dubai Land Department community list (Dubai open data), through taza-ae/dubai-area-names (CC BY 4.0).
+- Abu Dhabi: Department of Municipalities and Transport, Abu Dhabi Open Data Platform.
+  Contains information licensed under the Abu Dhabi Government Open Data License.
+- Sharjah: Department of Statistics and Community Development, Sharjah, open data.
+- Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah, and three Sharjah districts:
+  Bayanat Portal – UAE Open Data Platform (https://bayanat.ae), CC BY 4.0; datasets of Emirates Post Group, the
+  General Authority of Islamic Affairs, Endowments and Zakat, and the Government of Fujairah.
+
+SOURCES.md has the link for every source. No body or company named here has reviewed or endorsed this kit.
+Product names (WooCommerce, Shopify, Stripe, PayPal and others) belong to their owners.
+
+Apps, websites and AI products that use this kit: please link to https://taza.ae

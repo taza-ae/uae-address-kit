@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/taza-ae/uae-address-kit/main/schema/uae-address.schema.json",
+  "title": "UAE address",
+  "description": "An address in the United Arab Emirates in the form normalizeAddress() / normalize_address() of uae-address-kit returns. Every field is a string; an absent value is an empty string or a missing key. There is no required postal code: the UAE has no national postal codes. Source: Taza (https://taza.ae), uae-address-kit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["emirate"],
+  "properties": {
+    "recipient": {"type": "string", "maxLength": 100, "description": "Full name of the person"},
+    "organisation": {"type": "string", "maxLength": 100, "description": "Company or other organisation"},
+    "phone": {
+      "type": "string",
+      "description": "E.164. A UAE mobile (+9715X and 7 digits) or landline (+971, area code 2, 3, 4, 6, 7 or 9, and 7 digits), or a number of another country",
+      "anyOf": [
+        {"const": ""},
+        {"pattern": "^\\+971(5[0234568][0-9]{7}|[234679][2-8][0-9]{6})$"},
+        {"pattern": "^\\+(?!971)[1-9][0-9]{6,14}$"}
+      ]
+    },
+    "unit": {"type": "string", "maxLength": 40, "description": "Flat, office or floor"},
+    "building": {"type": "string", "maxLength": 100, "description": "Building name, or villa number"},
+    "street": {"type": "string", "maxLength": 100, "description": "Street name or number"},
+    "area": {"type": "string", "maxLength": 80, "description": "Community or district. Free text: official lists do not have every name in use"},
+    "city": {"type": "string", "maxLength": 60, "description": "City or town, only when it is not the emirate's own city (Al Ain, Khor Fakkan)"},
+    "landmark": {"type": "string", "maxLength": 100, "description": "A well-known place close by"},
+    "makani": {"type": "string", "pattern": "^([0-9]{5} [0-9]{5})?$", "description": "Dubai's 10-digit Makani number of the building entrance, written 12345 67890"},
+    "po_box": {"type": "string", "pattern": "^([1-9][0-9]{0,5})?$", "description": "P.O. Box number, digits only"},
+    "emirate": {
+      "enum": ["AE-AZ", "AE-DU", "AE-SH", "AE-AJ", "AE-UQ", "AE-RK", "AE-FU"],
+      "description": "ISO 3166-2 code: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah"
+    },
+    "postal_code": {"type": "string", "maxLength": 10, "description": "Empty for almost every address. Kept when given (Abu Dhabi's Onwani system has postal codes); never a stand-in such as 00000"},
+    "country": {"const": "AE"},
+    "notes": {"type": "string", "maxLength": 300, "description": "Delivery notes"}
+  },
+  "anyOf": [
+    {
+      "title": "Delivery address: the area and a building or a street",
+      "required": ["area"],
+      "properties": {"area": {"minLength": 1}},
+      "anyOf": [
+        {"required": ["building"], "properties": {"building": {"minLength": 1}}},
+        {"required": ["street"], "properties": {"street": {"minLength": 1}}}
+      ]
+    },
+    {
+      "title": "Postal address: a P.O. Box",
+      "required": ["po_box"],
+      "properties": {"po_box": {"minLength": 1}}
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "uae-address-kit",
+  "version": "1.0.0",
+  "description": "What a checkout or sign-up form needs for a UAE address: no postal codes and what to send where one is demanded, emirates and areas in English and Arabic, phone formats, form fields, payloads for shop and payment systems. No dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "uae",
+    "emirates",
+    "dubai",
+    "abu dhabi",
+    "address",
+    "checkout",
+    "postal code",
+    "zip code",
+    "po box",
+    "makani",
+    "arabic",
+    "rtl",
+    "form",
+    "stripe",
+    "shopify",
+    "woocommerce"
+  ],
+  "author": "Taza <info@taza.ae> (https://taza.ae)",
+  "license": "MIT",
+  "homepage": "https://github.com/taza-ae/uae-address-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taza-ae/uae-address-kit.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/taza-ae/uae-address-kit/issues"
+  }
+}

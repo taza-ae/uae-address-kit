@@ -1,0 +1,258 @@
+{
+  "_about": "The fields of a UAE address form, in the order to show them. 'autocomplete' values are the WHATWG HTML autofill tokens. 'dir': 'ltr' marks fields whose content is numbers or codes and must stay left-to-right on an Arabic page. 'show_for' limits a field to some emirates. In Arabic text a phone number is wrapped in the isolate marks U+2066 and U+2069 so that its digits keep their order. Labels, hints and messages are ours (CC BY 4.0).",
+  "fields": [
+    {
+      "name": "recipient",
+      "type": "text",
+      "required": true,
+      "autocomplete": "name",
+      "maxlength": 100,
+      "label": {
+        "en": "Full name",
+        "ar": "الاسم الكامل"
+      }
+    },
+    {
+      "name": "phone",
+      "type": "tel",
+      "required": true,
+      "autocomplete": "tel",
+      "inputmode": "tel",
+      "dir": "ltr",
+      "maxlength": 20,
+      "label": {
+        "en": "Mobile number",
+        "ar": "رقم الهاتف المتحرك"
+      },
+      "hint": {
+        "en": "The courier calls this number. Example: 050 123 4567",
+        "ar": "سيتصل بك المندوب على هذا الرقم. مثال: ⁦050 123 4567⁩"
+      },
+      "placeholder": "050 123 4567"
+    },
+    {
+      "name": "emirate",
+      "type": "select",
+      "required": true,
+      "autocomplete": "address-level1",
+      "label": {
+        "en": "Emirate",
+        "ar": "الإمارة"
+      },
+      "prompt": {
+        "en": "Choose an emirate",
+        "ar": "اختر الإمارة"
+      }
+    },
+    {
+      "name": "city",
+      "type": "text",
+      "required": false,
+      "autocomplete": "address-level2",
+      "maxlength": 60,
+      "label": {
+        "en": "City or town",
+        "ar": "المدينة"
+      },
+      "hint": {
+        "en": "Only if it is not the emirate's own city, for example Al Ain or Khor Fakkan",
+        "ar": "فقط إذا كانت غير مدينة الإمارة نفسها، مثل العين أو خورفكان"
+      }
+    },
+    {
+      "name": "area",
+      "type": "text",
+      "required": true,
+      "autocomplete": "address-level3",
+      "maxlength": 80,
+      "list": "areas",
+      "label": {
+        "en": "Area",
+        "ar": "المنطقة"
+      },
+      "hint": {
+        "en": "The community or district, for example Al Barsha or Khalifa City",
+        "ar": "الحي أو المنطقة السكنية، مثل البرشاء أو مدينة خليفة"
+      }
+    },
+    {
+      "name": "street",
+      "type": "text",
+      "required": false,
+      "autocomplete": "address-line1",
+      "maxlength": 100,
+      "label": {
+        "en": "Street",
+        "ar": "الشارع"
+      },
+      "hint": {
+        "en": "Street name or number",
+        "ar": "اسم الشارع أو رقمه"
+      }
+    },
+    {
+      "name": "building",
+      "type": "text",
+      "required": true,
+      "autocomplete": "address-line2",
+      "maxlength": 100,
+      "label": {
+        "en": "Building or villa",
+        "ar": "المبنى أو الفيلا"
+      },
+      "hint": {
+        "en": "Building name, or villa number",
+        "ar": "اسم المبنى أو رقم الفيلا"
+      }
+    },
+    {
+      "name": "unit",
+      "type": "text",
+      "required": false,
+      "autocomplete": "address-line3",
+      "maxlength": 40,
+      "label": {
+        "en": "Flat or office",
+        "ar": "الشقة أو المكتب"
+      },
+      "hint": {
+        "en": "Flat or office number, and the floor",
+        "ar": "رقم الشقة أو المكتب والطابق"
+      }
+    },
+    {
+      "name": "landmark",
+      "type": "text",
+      "required": false,
+      "autocomplete": "off",
+      "maxlength": 100,
+      "label": {
+        "en": "Nearest landmark",
+        "ar": "أقرب معلم بارز"
+      },
+      "hint": {
+        "en": "A mosque, mall, school or metro station close by",
+        "ar": "مسجد أو مركز تجاري أو مدرسة أو محطة مترو قريبة"
+      }
+    },
+    {
+      "name": "makani",
+      "type": "text",
+      "required": false,
+      "autocomplete": "off",
+      "inputmode": "numeric",
+      "dir": "ltr",
+      "maxlength": 12,
+      "show_for": [
+        "AE-DU"
+      ],
+      "pattern": "[0-9]{5}[ -]?[0-9]{5}",
+      "label": {
+        "en": "Makani number",
+        "ar": "رقم مكاني"
+      },
+      "hint": {
+        "en": "The 10 digits on the blue plate at the entrance. Dubai only",
+        "ar": "الأرقام العشرة على اللوحة الزرقاء عند المدخل. في دبي فقط"
+      },
+      "placeholder": "12345 67890"
+    },
+    {
+      "name": "po_box",
+      "type": "text",
+      "required": false,
+      "autocomplete": "off",
+      "inputmode": "numeric",
+      "dir": "ltr",
+      "maxlength": 8,
+      "pattern": "[0-9]{1,6}",
+      "label": {
+        "en": "P.O. Box",
+        "ar": "صندوق البريد"
+      },
+      "hint": {
+        "en": "Only if your post goes to a box at Emirates Post",
+        "ar": "فقط إذا كان بريدك يصل إلى صندوق لدى بريد الإمارات"
+      }
+    },
+    {
+      "name": "notes",
+      "type": "textarea",
+      "required": false,
+      "autocomplete": "off",
+      "maxlength": 300,
+      "label": {
+        "en": "Delivery notes",
+        "ar": "ملاحظات التوصيل"
+      }
+    }
+  ],
+  "postal_code": {
+    "name": "postal_code",
+    "show": false,
+    "required": false,
+    "autocomplete": "postal-code",
+    "inputmode": "numeric",
+    "dir": "ltr",
+    "maxlength": 10,
+    "label": {
+      "en": "Postal code",
+      "ar": "الرمز البريدي"
+    },
+    "note": {
+      "en": "The UAE has no national postal codes. Leave this empty.",
+      "ar": "لا توجد رموز بريدية وطنية في دولة الإمارات. اترك هذا الحقل فارغاً."
+    }
+  },
+  "country": {
+    "name": "country",
+    "autocomplete": "country",
+    "value": "AE",
+    "label": {
+      "en": "Country",
+      "ar": "الدولة"
+    }
+  },
+  "messages": {
+    "required": {
+      "en": "Fill in this field",
+      "ar": "يرجى تعبئة هذا الحقل"
+    },
+    "unknown_emirate": {
+      "en": "Choose one of the seven emirates",
+      "ar": "اختر إحدى الإمارات السبع"
+    },
+    "invalid_phone": {
+      "en": "Enter a UAE number such as 050 123 4567, or a number with its country code",
+      "ar": "أدخل رقماً إماراتياً مثل ⁦050 123 4567⁩ أو رقماً مع رمز الدولة"
+    },
+    "invalid_makani": {
+      "en": "A Makani number has 10 digits",
+      "ar": "رقم مكاني يتكون من 10 أرقام"
+    },
+    "invalid_po_box": {
+      "en": "A P.O. Box number has up to 6 digits",
+      "ar": "رقم صندوق البريد يتكون من 6 أرقام على الأكثر"
+    },
+    "street_or_building": {
+      "en": "Give the building or the street",
+      "ar": "أدخل اسم المبنى أو الشارع"
+    },
+    "not_uae": {
+      "en": "This form is for addresses in the UAE",
+      "ar": "هذا النموذج خاص بالعناوين داخل دولة الإمارات"
+    },
+    "too_long": {
+      "en": "This is too long",
+      "ar": "النص أطول من المسموح"
+    },
+    "postal_code_not_expected": {
+      "en": "The UAE has no national postal codes: check this is not a P.O. Box number",
+      "ar": "لا توجد رموز بريدية وطنية في الإمارات: تأكد أن هذا ليس رقم صندوق بريد"
+    },
+    "makani_outside_dubai": {
+      "en": "Makani numbers are used in Dubai",
+      "ar": "أرقام مكاني مستخدمة في دبي"
+    }
+  }
+}

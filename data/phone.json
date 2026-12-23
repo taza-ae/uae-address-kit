@@ -1,0 +1,12 @@
+{
+  "_about": "The two kinds of number a UAE address form takes as a contact number. Ranges: TDRA National Numbering Plan, Annex 1 (mobile: 0 + 5 + Z + 7 digits; fixed: 0 + area code + 7 digits whose first is 2 to 8); mobile codes in service as in Google's libphonenumber metadata. The uae-validators package has every range and the source of each.",
+  "calling_code": "971",
+  "trunk_prefix": "0",
+  "mobile": "5[0234568][0-9]{7}",
+  "landline": "[234679][2-8][0-9]{6}",
+  "examples": {
+    "mobile": "050 123 4567",
+    "landline": "04 234 5678",
+    "e164": "+971501234567"
+  }
+}

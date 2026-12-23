@@ -1,0 +1,446 @@
+{
+  "_about": "How shop, payment and address systems treat a UAE address, read on 2026-12-23 from each system's own source code, API specification or documentation (links in SOURCES.md). 'postal_code': absent = the system has no such field for AE; hidden = present but not shown; optional; required = the system refuses an empty value by default. 'emirates': list = a built-in list of the seven emirates; none = free text or no field. 'send' is what the mapper of this kit puts in the postal code when the address has none: omit or placeholder. 'payload' maps the system's field names to the parts of an address this kit prepares.",
+  "checked": "2026-12-23",
+  "platforms": [
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce",
+      "kind": "shop",
+      "postal_code": "hidden",
+      "emirates": "none",
+      "send": "omit",
+      "note": "Core hides the postcode for AE and has no list of emirates; add one with the woocommerce_states filter (configs/woocommerce).",
+      "source": "woocommerce-countries",
+      "payload": {
+        "first_name": "first_name",
+        "last_name": "last_name",
+        "company": "organisation",
+        "address_1": "line1",
+        "address_2": "line2",
+        "city": "city",
+        "state": "emirate_code",
+        "postcode": "postal_code",
+        "country": "country",
+        "phone": "phone"
+      }
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "kind": "shop",
+      "postal_code": "absent",
+      "emirates": "list",
+      "send": "omit",
+      "note": "The AE address format has no zip and the seven emirates are built in with Arabic names. Nothing to change; send the province code.",
+      "source": "shopify-worldwide",
+      "payload": {
+        "firstName": "first_name",
+        "lastName": "last_name",
+        "company": "organisation",
+        "address1": "line1",
+        "address2": "line2",
+        "city": "city",
+        "provinceCode": "emirate_code",
+        "countryCode": "country",
+        "zip": "postal_code",
+        "phone": "phone"
+      }
+    },
+    {
+      "id": "magento",
+      "name": "Magento / Adobe Commerce",
+      "kind": "shop",
+      "postal_code": "required",
+      "emirates": "none",
+      "send": "omit",
+      "note": "AE is not in optional_zip_countries on a fresh install, so the postcode is demanded until the country is added there (configs/magento). No emirates in core.",
+      "source": "magento-directory",
+      "payload": {
+        "firstname": "first_name",
+        "lastname": "last_name",
+        "company": "organisation",
+        "street": "lines",
+        "city": "city",
+        "region": "emirate_name",
+        "region_code": "emirate_code",
+        "postcode": "postal_code",
+        "country_id": "country",
+        "telephone": "phone"
+      }
+    },
+    {
+      "id": "prestashop",
+      "name": "PrestaShop",
+      "kind": "shop",
+      "postal_code": "required",
+      "emirates": "none",
+      "send": "omit",
+      "note": "The install data marks AE as needing a zip code with no format and has no states; switch the requirement off for the country (configs/prestashop).",
+      "source": "prestashop-country",
+      "payload": {
+        "firstname": "first_name",
+        "lastname": "last_name",
+        "company": "organisation",
+        "address1": "line1",
+        "address2": "line2",
+        "city": "city",
+        "postcode": "postal_code",
+        "phone_mobile": "phone"
+      }
+    },
+    {
+      "id": "opencart",
+      "name": "OpenCart",
+      "kind": "shop",
+      "postal_code": "optional",
+      "emirates": "list",
+      "send": "omit",
+      "note": "Postcode is not required for AE and seven zones exist, under transliterated names (and the code ADH for Abu Dhabi in 4.0.2.3); rename them in Localisation, Zones.",
+      "source": "opencart-install"
+    },
+    {
+      "id": "bigcommerce",
+      "name": "BigCommerce",
+      "kind": "shop",
+      "postal_code": "required",
+      "emirates": "unknown",
+      "send": "placeholder",
+      "note": "Zip/Postcode is a built-in required address field that the merchant cannot make optional.",
+      "source": "bigcommerce-help"
+    },
+    {
+      "id": "wix",
+      "name": "Wix",
+      "kind": "shop",
+      "postal_code": "required",
+      "emirates": "unknown",
+      "send": "placeholder",
+      "note": "Zip/Postal Code is in the list of checkout fields that cannot be made optional.",
+      "source": "wix-help"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "Stripe's own address data for AE has no postcode and asks for the emirate as free text. Send no postal_code, and do not block AE cards on a failed postal code check.",
+      "source": "stripe-address-data",
+      "payload": {
+        "name": "name",
+        "phone": "phone",
+        "address.line1": "line1",
+        "address.line2": "line2",
+        "address.city": "city",
+        "address.state": "emirate_name",
+        "address.postal_code": "postal_code",
+        "address.country": "country"
+      }
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "For AE the city is required and the postal code optional; there are no fixed values for the emirate.",
+      "source": "paypal-address-requirements",
+      "payload": {
+        "name.full_name": "name",
+        "address.address_line_1": "line1",
+        "address.address_line_2": "line2",
+        "address.admin_area_2": "city",
+        "address.admin_area_1": "emirate_name",
+        "address.postal_code": "postal_code",
+        "address.country_code": "country"
+      }
+    },
+    {
+      "id": "checkout_com",
+      "name": "Checkout.com",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "The API specification says to leave the zip out for a UAE address.",
+      "source": "checkout-api",
+      "payload": {
+        "address_line1": "line1",
+        "address_line2": "line2",
+        "city": "city",
+        "state": "emirate_name",
+        "zip": "postal_code",
+        "country": "country"
+      }
+    },
+    {
+      "id": "telr",
+      "name": "Telr",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "Optional at the gateway, though an acquiring bank may ask for it; Telr warns that pre-set values cause processing problems.",
+      "source": "telr-docs"
+    },
+    {
+      "id": "paytabs",
+      "name": "PayTabs",
+      "kind": "payment",
+      "postal_code": "required",
+      "emirates": "none",
+      "send": "placeholder",
+      "note": "The hosted page asks the customer for what is missing; the direct card route requires a zip, and the UAE is not among the countries PayTabs exempts.",
+      "source": "paytabs-docs",
+      "payload": {
+        "name": "name",
+        "phone": "phone",
+        "street1": "street",
+        "city": "city",
+        "state": "emirate_code",
+        "country": "country",
+        "zip": "postal_code"
+      }
+    },
+    {
+      "id": "ngenius",
+      "name": "N-Genius (Network International)",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "The postal code is not among the mandatory order attributes.",
+      "source": "ngenius-docs"
+    },
+    {
+      "id": "amazon_payment_services",
+      "name": "Amazon Payment Services",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "No postal field in the standard purchase request; optional in the fraud and 3-D Secure requests.",
+      "source": "aps-docs"
+    },
+    {
+      "id": "tap",
+      "name": "Tap Payments",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "No postal field on charges; optional elsewhere.",
+      "source": "tap-docs"
+    },
+    {
+      "id": "ziina",
+      "name": "Ziina",
+      "kind": "payment",
+      "postal_code": "absent",
+      "emirates": "none",
+      "send": "omit",
+      "note": "The payment API has no address fields.",
+      "source": "ziina-api"
+    },
+    {
+      "id": "tabby",
+      "name": "Tabby",
+      "kind": "payment",
+      "postal_code": "required",
+      "emirates": "none",
+      "send": "placeholder",
+      "note": "shipping_address requires city, address and zip; Tabby's own sample for a Dubai address sends 00000.",
+      "source": "tabby-api",
+      "payload": {
+        "city": "city",
+        "address": "street",
+        "zip": "postal_code"
+      }
+    },
+    {
+      "id": "tamara",
+      "name": "Tamara",
+      "kind": "payment",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "postal_code is optional ('if any'); region is a required text field, so send the emirate there.",
+      "source": "tamara-api",
+      "payload": {
+        "first_name": "first_name",
+        "last_name": "last_name",
+        "line1": "line1",
+        "line2": "line2",
+        "region": "emirate_name",
+        "city": "city",
+        "postal_code": "postal_code",
+        "country_code": "country",
+        "phone_number": "phone"
+      }
+    },
+    {
+      "id": "google",
+      "name": "Google address data (libaddressinput)",
+      "kind": "library",
+      "postal_code": "absent",
+      "emirates": "list",
+      "send": "omit",
+      "note": "Format: name, organisation, address lines, emirate. No postal code and no city line; emirates carry ISO ids.",
+      "source": "libaddressinput-ae",
+      "payload": {
+        "regionCode": "country",
+        "languageCode": "lang",
+        "administrativeArea": "emirate_name",
+        "locality": "city_given",
+        "addressLines": "lines",
+        "recipients": "names",
+        "organization": "organisation"
+      }
+    },
+    {
+      "id": "schema_org",
+      "name": "schema.org PostalAddress",
+      "kind": "library",
+      "postal_code": "optional",
+      "emirates": "none",
+      "send": "omit",
+      "note": "For structured data on a web page.",
+      "source": "schema-org",
+      "payload": {
+        "@type": "=PostalAddress",
+        "streetAddress": "street",
+        "postOfficeBoxNumber": "po_box",
+        "addressLocality": "city",
+        "addressRegion": "emirate_name",
+        "postalCode": "postal_code",
+        "addressCountry": "country"
+      }
+    },
+    {
+      "id": "commerceguys",
+      "name": "commerceguys/addressing (Drupal Commerce)",
+      "kind": "library",
+      "postal_code": "absent",
+      "emirates": "list",
+      "send": "omit",
+      "note": "No postal code in the AE format; emirates in English and Arabic.",
+      "source": "commerceguys-addressing"
+    },
+    {
+      "id": "django_localflavor",
+      "name": "django-localflavor",
+      "kind": "library",
+      "postal_code": "optional",
+      "emirates": "list",
+      "send": "omit",
+      "note": "Has a UAE module since 5.1: the postal code field accepts only 00000 or nothing, and Ras Al Khaimah has the code RA, not the ISO code RK.",
+      "source": "django-localflavor-ae"
+    }
+  ],
+  "emirate_code_variants": {
+    "_about": "Codes for the emirates that differ from ISO 3166-2 in other systems. The kit reads them all and writes ISO.",
+    "AE-AZ": [
+      "AB",
+      "ADH",
+      "AUH"
+    ],
+    "AE-RK": [
+      "RA"
+    ],
+    "AE-UQ": [
+      "UM"
+    ]
+  },
+  "sources": {
+    "woocommerce-countries": {
+      "title": "WooCommerce source, class-wc-countries.php (get_country_locale)",
+      "url": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-countries.php"
+    },
+    "shopify-worldwide": {
+      "title": "Shopify/worldwide, data/regions/AE.yml",
+      "url": "https://github.com/Shopify/worldwide/blob/main/data/regions/AE.yml"
+    },
+    "magento-directory": {
+      "title": "Magento source, Directory/etc/config.xml (optional_zip_countries)",
+      "url": "https://github.com/magento/magento2/blob/2.4-develop/app/code/Magento/Directory/etc/config.xml"
+    },
+    "prestashop-country": {
+      "title": "PrestaShop source, install-dev/data/xml/country.xml",
+      "url": "https://github.com/PrestaShop/PrestaShop/blob/develop/install-dev/data/xml/country.xml"
+    },
+    "opencart-install": {
+      "title": "OpenCart source, upload/install/opencart.sql (country and zone tables)",
+      "url": "https://github.com/opencart/opencart/blob/4.0.2.3/upload/install/opencart.sql"
+    },
+    "bigcommerce-help": {
+      "title": "BigCommerce Help Center, Adding and Editing Fields in the Account Signup Form",
+      "url": "https://help.bigcommerce.com/hc/en-us/articles/56474341708436-Adding-and-Editing-Fields-in-the-Account-Signup-Form"
+    },
+    "wix-help": {
+      "title": "Wix Help Center, Request: Making Some Checkout Page Fields Non-Mandatory",
+      "url": "https://support.wix.com/en/article/request-making-some-checkout-page-fields-non-mandatory"
+    },
+    "stripe-address-data": {
+      "title": "Stripe API reference, Checkout Sessions and billing details collection",
+      "url": "https://docs.stripe.com/payments/payment-element/control-billing-details-collection"
+    },
+    "paypal-address-requirements": {
+      "title": "PayPal Server SDK, Country Address Requirements",
+      "url": "https://developer.paypal.com/serversdk/php/api-endpoints/orders/country-address-requirements"
+    },
+    "checkout-api": {
+      "title": "Checkout.com API specification",
+      "url": "https://api-reference.checkout.com/"
+    },
+    "telr-docs": {
+      "title": "Telr documentation, Customer details",
+      "url": "https://docs.telr.com/reference/customer-details"
+    },
+    "paytabs-docs": {
+      "title": "PayTabs documentation, Request and response customer details",
+      "url": "https://docs.paytabs.com/manuals/PT-API-Endpoints/Integration-Types-Manuals/Request-Response-Parameters/Request-Response-Customer-Details"
+    },
+    "ngenius-docs": {
+      "title": "N-Genius documentation, List of order input attributes",
+      "url": "https://docs.ngenius-payments.com/reference/list-of-order-input-attributes"
+    },
+    "aps-docs": {
+      "title": "Amazon Payment Services documentation, Hosted checkout",
+      "url": "https://paymentservices.amazon.com/docs/api/accepting-payments/hosted-checkout"
+    },
+    "tap-docs": {
+      "title": "Tap Payments API reference, Create a charge",
+      "url": "https://developers.tap.company/reference/create-a-charge"
+    },
+    "ziina-api": {
+      "title": "Ziina payment API specification",
+      "url": "https://docs.ziina.com/api-reference/payment-service-openapi.json"
+    },
+    "tabby-api": {
+      "title": "Tabby API reference, Create a session",
+      "url": "https://docs.tabby.ai/api-reference/checkout/create-a-session"
+    },
+    "tamara-api": {
+      "title": "Tamara API reference, Get order details",
+      "url": "https://docs.tamara.co/reference/getorderdetails"
+    },
+    "libaddressinput-ae": {
+      "title": "Google address data service, AE",
+      "url": "https://chromium-i18n.appspot.com/ssl-address/data/AE"
+    },
+    "schema-org": {
+      "title": "schema.org, PostalAddress",
+      "url": "https://schema.org/PostalAddress"
+    },
+    "commerceguys-addressing": {
+      "title": "commerceguys/addressing, AddressFormatRepository",
+      "url": "https://github.com/commerceguys/addressing/blob/master/src/AddressFormat/AddressFormatRepository.php"
+    },
+    "django-localflavor-ae": {
+      "title": "django-localflavor, localflavor/ae",
+      "url": "https://github.com/django/django-localflavor/tree/master/localflavor/ae"
+    }
+  }
+}

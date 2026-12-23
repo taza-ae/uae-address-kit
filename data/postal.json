@@ -1,0 +1,50 @@
+{
+  "_about": "What is known about postal codes in the UAE and what to do when a system insists on one. Each fact names its source; SOURCES.md has the links.",
+  "national_postal_code": false,
+  "facts": [
+    {
+      "id": "upu",
+      "en": "The Universal Postal Union's addressing sheet for the UAE has no postcode line: recipient, PO BOX and number, city, country.",
+      "source": "upu-are"
+    },
+    {
+      "id": "google",
+      "en": "Google's address data for AE has no postal code in the format and requires only the address lines and the emirate.",
+      "source": "libaddressinput-ae"
+    },
+    {
+      "id": "onwani",
+      "en": "Abu Dhabi's Onwani addressing system lists a 'Postal Code' as a part of an address, so a filled postal code is kept, not rejected.",
+      "source": "dmt-onwani"
+    },
+    {
+      "id": "no-official-zeros",
+      "en": "No official body tells people to type 00000. Carriers and most payment systems say to leave the field empty.",
+      "source": "platforms"
+    }
+  ],
+  "placeholder": "00000",
+  "placeholder_basis": "A convention, not a code: it is the value in Tabby's own sample for a Dubai address and the only value django-localflavor accepts for the UAE.",
+  "placeholders_removed": [
+    "na",
+    "none",
+    "nil",
+    "null",
+    "no",
+    "nocode",
+    "nozip",
+    "nopostcode",
+    "nopostalcode",
+    "x",
+    "xx",
+    "xxx",
+    "xxxx",
+    "xxxxx"
+  ],
+  "po_box": {
+    "min_digits": 1,
+    "max_digits": 6,
+    "basis": "No official format is published; the UPU sheet shows boxes of three and five digits, and six is the longest seen in official publications."
+  },
+  "placeholders_note": "Besides these words, any run of zeros and any value made only of dashes, dots or similar marks is treated as a stand-in."
+}

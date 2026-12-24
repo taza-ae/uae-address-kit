@@ -127,11 +127,11 @@ export function normalizeAddress(input) {
     note("city", "city_same_as_emirate");
   }
 
-  // area: the list's spelling when the name is on the emirate's list; otherwise as typed
+  // area: the list's spelling when the name is on the emirate's list ("JVC" becomes the full name); otherwise as typed
   if (e && a.area) {
     const hit = findArea(a.area, e.iso);
-    if (hit && hit[hit.matched] !== a.area) {
-      a.area = hit[hit.matched];
+    if (hit && hit.name !== a.area) {
+      a.area = hit.name;
       note("area", "area_recognised");
     }
   }

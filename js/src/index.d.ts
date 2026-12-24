@@ -85,12 +85,19 @@ export interface Area {
   en: string;
   /** Missing where the source publishes no Arabic name. */
   ar?: string;
+  /** A name the place is better known under. */
   also_en?: string;
   also_ar?: string;
+  /** Other ways people write it: "Al Quoz 1", "Umm Suqeim First". */
+  spellings?: string[];
+  /** Abbreviations: "JVC". */
+  short?: string[];
 }
 export interface FoundArea extends Area {
   emirate: EmirateIso;
-  matched: "en" | "ar" | "also_en" | "also_ar";
+  matched: "en" | "ar" | "also_en" | "also_ar" | "spellings" | "short";
+  /** What to write on the label: the matched name, or the full name when an abbreviation matched. */
+  name: string;
 }
 export function areas(emirate: unknown): Area[];
 export function findArea(text: unknown, emirate?: unknown): FoundArea | null;

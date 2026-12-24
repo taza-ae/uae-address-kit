@@ -148,8 +148,8 @@ def normalize_address(address):
 
     if e and a["area"]:
         hit = find_area(a["area"], e["iso"])
-        if hit and hit[hit["matched"]] != a["area"]:
-            a["area"] = hit[hit["matched"]]
+        if hit and hit["name"] != a["area"]:
+            a["area"] = hit["name"]
             note("area", "area_recognised")
 
     if a["phone"]:

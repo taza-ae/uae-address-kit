@@ -12,7 +12,7 @@ const arabic = (s) => s.replace(/[0-9]/g, (d) => (rand() < 0.5 ? String.fromCode
 
 const EMIRATES = ["Dubai", "dubai ", "DXB", "AE-AZ", "Abu Dhabi", "Sharjah", "SHJ", "Ajman", "UAQ", "RAK", "RA", "Fujairah", "\u062f\u0628\u064a",
   "\u0627\u0644\u0634\u0627\u0631\u0642\u0629", "\u0623\u0628\u0648 \u0638\u0628\u064a", "Emirate of Dubai", "Oman", "", "", "x"];
-const AREAS = [...lib.areas("Dubai").slice(0, 60).flatMap((a) => [a.en, a.ar, a.also_en ?? a.en]), ...lib.areas("AE-AZ").map((a) => a.en.toUpperCase()),
+const AREAS = [...lib.areas("Dubai").flatMap((a) => [a.en, a.ar, a.also_en ?? a.en, ...(a.spellings ?? []), ...(a.short ?? [])]), ...lib.areas("AE-AZ").map((a) => a.en.toUpperCase()),
   "New Compound 7", "", "Dubai", "sharjah", "  Al  Majaz 2 "];
 const ODD = ["\u200f", "\u00a0", "\t", "\u2066", "\u2069", "-", ".", "/", " ", "\u0640", "\u064e", "A", "\u00e9", "\u0130", "\u00df", "0", "\ufeff", "\n"];
 const PHONES = () => pick(["+971", "00971", "0", "", "971", "+971 0", "+44", "+1", "tel:+971-"]) + pick(["50", "52", "53", "54", "55", "56", "58", "51", "2", "3", "4", "6", "7", "9", "800", "20"]) + pick(["", " "]) + digits(5 + int(5));

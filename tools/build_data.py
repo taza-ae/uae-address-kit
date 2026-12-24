@@ -31,6 +31,66 @@ def load(name):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
 
 
+ORDINALS = {"First": 1, "Second": 2, "Third": 3, "Fourth": 4, "Fifth": 5, "Sixth": 6,
+            "الأولى": 1, "الثانية": 2, "الثالثة": 3, "الرابعة": 4, "الخامسة": 5, "السادسة": 6}
+
+
+def read(slug):
+    path = DATA / "areas" / (slug + ".csv")
+    with path.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def listed(text):
+    return [t.strip() for t in (text or "").split(";") if t.strip()]
+
+
+def numbered(names):
+    """"Al Barsha First" is also written "Al Barsha 1"."""
+    out = []
+    for name in names:
+        head, _, last = name.rpartition(" ")
+        if head and last in ORDINALS:
+            out.append("%s %d" % (head, ORDINALS[last]))
+    return out
+
+
+def dubai(rows):
+    """The register's communities with the other ways to write them, and the names in everyday use."""
+    other = {r["en"]: r for r in read("dubai-spellings")}
+    for row in rows:
+        o = other.pop(row["en"], {})
+        names = listed(o.get("spellings"))
+        names += numbered([row["en"], row["ar"], row.get("also_en", "")] + names)
+        if names:
+            row["spellings"] = names
+        if listed(o.get("short")):
+            row["short"] = listed(o["short"])
+    if other:
+        sys.exit("dubai-spellings.csv names areas that are not in dubai.csv: %s" % ", ".join(other))
+    for r in read("dubai-common"):
+        row = {"en": r["en"], "ar": r["ar"]}
+        for k in ("spellings", "short"):
+            if listed(r[k]):
+                row[k] = listed(r[k])
+        rows.append(row)
+    return sorted(rows, key=lambda r: r["en"].lower())
+
+
+def one_place_each(iso, rows):
+    """A name may be the main name of one place and a second name of it, never of two places."""
+    sys.path.insert(0, str(ROOT / "python" / "src" / "uae_address_kit"))
+    from _util import name_key
+    seen = {}
+    for row in rows:
+        for name in [row["en"], row.get("also_en", "")] + row.get("spellings", []) + row.get("short", []):
+            if re.search("[\u0600-\u06ff]", name) or not name:
+                continue
+            k = name_key(name)
+            if seen.setdefault(k, row["en"]) != row["en"]:
+                sys.exit("%s: %r leads to both %s and %s" % (iso, name, seen[k], row["en"]))
+
+
 def areas():
     out = {}
     for slug, iso in AREA_FILES.items():
@@ -47,7 +107,8 @@ def areas():
                         if also_ar and also_ar != r["ar"]:
                             row["also_ar"] = also_ar
                     rows.append(row)
-        out[iso] = rows
+        out[iso] = dubai(rows) if slug == "dubai" else rows
+        one_place_each(iso, out[iso])
     return out
 
 

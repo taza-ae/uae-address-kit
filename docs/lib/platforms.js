@@ -32,6 +32,8 @@ export function platform(id) {
  *
  *   line1: flat, building and street (or the P.O. Box when there is nothing else);
  *   line2: area, landmark, Makani number, P.O. Box;
+ *   line2_area_last: the same as line2 with the area at the end behind an invisible U+2060, the way
+ *     Shopify keeps the neighbourhood inside address2;
  *   lines: [line1, line2] without empty ones;  street: the same in one string;
  *   city: the city if given, otherwise the emirate's name (each emirate is named after its city);
  *   city_given: only what was given;
@@ -45,15 +47,16 @@ export function addressParts(input, lang = "en") {
   const sep = ar ? "\u060c " : ", ";
   const box = a.po_box ? (ar ? "\u0635.\u0628 " : "P.O. Box ") + a.po_box : "";
   let line1 = [a.unit, a.building, a.street].filter(Boolean).join(sep);
-  let line2 = [
-    a.area,
+  const besides = [
     a.landmark ? (ar ? "\u0628\u0627\u0644\u0642\u0631\u0628 \u0645\u0646 " : "Near ") + a.landmark : "",
     a.makani ? (ar ? "\u0645\u0643\u0627\u0646\u064a " : "Makani ") + a.makani : "",
     box,
-  ].filter(Boolean).join(sep);
+  ].filter(Boolean);
+  let line2 = [a.area, ...besides].filter(Boolean).join(sep);
+  let areaLast = a.area ? [...besides, ""].join(", ") + "\u2060" + a.area : line2;
   if (!line1) {
     line1 = line2;
-    line2 = "";
+    line2 = areaLast = "";
   }
   const e = EMIRATES.find((x) => x.iso === a.emirate);
   const emirateName = e ? (ar ? e.ar : e.en) : "";
@@ -68,6 +71,7 @@ export function addressParts(input, lang = "en") {
     phone: a.phone,
     line1,
     line2,
+    line2_area_last: areaLast,
     lines,
     street: lines.join(sep),
     city: a.city || emirateName,

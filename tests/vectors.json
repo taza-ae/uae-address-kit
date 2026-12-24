@@ -71,7 +71,7 @@
      "unit": "شقة ١٢٠٣",
      "building": "برج النخيل",
      "street": "",
-     "area": "البرشاء الاولى",
+     "area": "البرشاء الأولى",
      "city": "",
      "landmark": "",
      "makani": "12345 67890",
@@ -85,6 +85,10 @@
      {
       "field": "emirate",
       "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
      },
      {
       "field": "phone",
@@ -2098,7 +2102,7 @@
      "unit": "",
      "building": "",
      "street": "",
-     "area": "JVC",
+     "area": "Jumeirah Village Circle",
      "city": "",
      "landmark": "",
      "makani": "",
@@ -2112,6 +2116,302 @@
      {
       "field": "emirate",
       "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "Dubai",
+     "area": "jlt"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "Jumeirah Lake Towers",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "Dubai",
+     "area": "al quoz 1"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "Al Quoz 1",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "الخليج التجاري"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "الخليج التجاري",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "البرشاء الأولى"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "البرشاء الأولى",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "الكرامة"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "الكرامة",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "الخليج التجارى"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "الخليج التجاري",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "البرشاء الاولى"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "البرشاء الأولى",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
+     }
+    ]
+   }
+  },
+  {
+   "fn": "normalize_address",
+   "args": [
+    {
+     "emirate": "دبي",
+     "area": "الكرامه"
+    }
+   ],
+   "out": {
+    "address": {
+     "recipient": "",
+     "organisation": "",
+     "phone": "",
+     "unit": "",
+     "building": "",
+     "street": "",
+     "area": "الكرامة",
+     "city": "",
+     "landmark": "",
+     "makani": "",
+     "po_box": "",
+     "emirate": "AE-DU",
+     "postal_code": "",
+     "country": "AE",
+     "notes": ""
+    },
+    "changes": [
+     {
+      "field": "emirate",
+      "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
      }
     ]
    }
@@ -3256,7 +3556,7 @@
      "unit": "شقة ١٢٠٣",
      "building": "برج النخيل",
      "street": "",
-     "area": "البرشاء الاولى",
+     "area": "البرشاء الأولى",
      "city": "",
      "landmark": "",
      "makani": "12345 67890",
@@ -3270,6 +3570,10 @@
      {
       "field": "emirate",
       "code": "emirate_recognised"
+     },
+     {
+      "field": "area",
+      "code": "area_recognised"
      },
      {
       "field": "phone",
@@ -4738,7 +5042,7 @@
    "out": [
     "سارة أحمد",
     "شقة ١٢٠٣، برج النخيل",
-    "البرشاء الاولى",
+    "البرشاء الأولى",
     "مكاني ⁦12345 67890⁩",
     "دبي",
     "الإمارات العربية المتحدة",
@@ -4765,7 +5069,7 @@
    "out": [
     "سارة أحمد",
     "شقة ١٢٠٣، برج النخيل",
-    "البرشاء الاولى",
+    "البرشاء الأولى",
     "مكاني 12345 67890",
     "دبي",
     "الإمارات العربية المتحدة"
@@ -5274,7 +5578,7 @@
      "postal_code": "absent",
      "emirates": "list",
      "send": "omit",
-     "note": "The AE address format has no zip and the seven emirates are built in with Arabic names. Nothing to change; send the province code.",
+     "note": "No zip in the AE format; the seven emirates are built in with Arabic names. The neighborhood is a required field of its own at checkout, kept at the end of address2 behind an invisible U+2060. toPlatform() writes the area there; send the province code.",
      "has_payload": true
     },
     {
@@ -5491,7 +5795,7 @@
     "postal_code": "absent",
     "emirates": "list",
     "send": "omit",
-    "note": "The AE address format has no zip and the seven emirates are built in with Arabic names. Nothing to change; send the province code.",
+    "note": "No zip in the AE format; the seven emirates are built in with Arabic names. The neighborhood is a required field of its own at checkout, kept at the end of address2 behind an invisible U+2060. toPlatform() writes the area there; send the province code.",
     "has_payload": true
    }
   },
@@ -5544,6 +5848,7 @@
     "phone": "+971501234567",
     "line1": "Flat 1203, Palm View Tower, Street 12",
     "line2": "Al Barsha First, Near the metro station, Makani 12345 67890",
+    "line2_area_last": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
     "lines": [
      "Flat 1203, Palm View Tower, Street 12",
      "Al Barsha First, Near the metro station, Makani 12345 67890"
@@ -5581,6 +5886,7 @@
     "phone": "",
     "line1": "P.O. Box 1234",
     "line2": "",
+    "line2_area_last": "",
     "lines": [
      "P.O. Box 1234"
     ],
@@ -5620,12 +5926,13 @@
     "organisation": "",
     "phone": "+971501234567",
     "line1": "شقة ١٢٠٣، برج النخيل",
-    "line2": "البرشاء الاولى، مكاني 12345 67890",
+    "line2": "البرشاء الأولى، مكاني 12345 67890",
+    "line2_area_last": "مكاني 12345 67890, ⁠البرشاء الأولى",
     "lines": [
      "شقة ١٢٠٣، برج النخيل",
-     "البرشاء الاولى، مكاني 12345 67890"
+     "البرشاء الأولى، مكاني 12345 67890"
     ],
-    "street": "شقة ١٢٠٣، برج النخيل، البرشاء الاولى، مكاني 12345 67890",
+    "street": "شقة ١٢٠٣، برج النخيل، البرشاء الأولى، مكاني 12345 67890",
     "city": "دبي",
     "city_given": "",
     "emirate_code": "DU",
@@ -5655,6 +5962,7 @@
     "phone": "",
     "line1": "",
     "line2": "",
+    "line2_area_last": "",
     "lines": [],
     "street": "",
     "city": "",
@@ -5686,6 +5994,7 @@
     "phone": "",
     "line1": "",
     "line2": "",
+    "line2_area_last": "",
     "lines": [],
     "street": "",
     "city": "",
@@ -5804,7 +6113,7 @@
     "first_name": "سارة",
     "last_name": "أحمد",
     "address_1": "شقة ١٢٠٣, برج النخيل",
-    "address_2": "البرشاء الاولى, Makani 12345 67890",
+    "address_2": "البرشاء الأولى, Makani 12345 67890",
     "city": "Dubai",
     "state": "DU",
     "country": "AE",
@@ -5932,7 +6241,7 @@
     "firstName": "Sara",
     "lastName": "Ahmed",
     "address1": "Flat 1203, Palm View Tower, Street 12",
-    "address2": "Al Barsha First, Near the metro station, Makani 12345 67890",
+    "address2": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
     "city": "Dubai",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -5974,7 +6283,7 @@
    ],
    "out": {
     "address1": "26, Al Seray Street",
-    "address2": "Khalifa City",
+    "address2": "⁠Khalifa City",
     "city": "Abu Dhabi",
     "provinceCode": "AZ",
     "countryCode": "AE",
@@ -5999,7 +6308,7 @@
     "firstName": "سارة",
     "lastName": "أحمد",
     "address1": "شقة ١٢٠٣, برج النخيل",
-    "address2": "البرشاء الاولى, Makani 12345 67890",
+    "address2": "Makani 12345 67890, ⁠البرشاء الأولى",
     "city": "Dubai",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -6036,7 +6345,7 @@
     "firstName": "Sara",
     "lastName": "Ahmed",
     "address1": "Flat 1203، Palm View Tower، Street 12",
-    "address2": "Al Barsha First، بالقرب من the metro station، مكاني 12345 67890",
+    "address2": "بالقرب من the metro station, مكاني 12345 67890, ⁠Al Barsha First",
     "city": "دبي",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -6066,7 +6375,7 @@
     "firstName": "Sara",
     "lastName": "Ahmed",
     "address1": "Flat 1203, Palm View Tower, Street 12",
-    "address2": "Al Barsha First, Near the metro station, Makani 12345 67890",
+    "address2": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
     "city": "Dubai",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -6097,7 +6406,7 @@
     "firstName": "Sara",
     "lastName": "Ahmed",
     "address1": "Flat 1203, Palm View Tower, Street 12",
-    "address2": "Al Barsha First, Near the metro station, Makani 12345 67890",
+    "address2": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
     "city": "Dubai",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -6204,7 +6513,7 @@
     "lastname": "أحمد",
     "street": [
      "شقة ١٢٠٣, برج النخيل",
-     "البرشاء الاولى, Makani 12345 67890"
+     "البرشاء الأولى, Makani 12345 67890"
     ],
     "city": "Dubai",
     "region": "Dubai",
@@ -6404,7 +6713,7 @@
     "firstname": "سارة",
     "lastname": "أحمد",
     "address1": "شقة ١٢٠٣, برج النخيل",
-    "address2": "البرشاء الاولى, Makani 12345 67890",
+    "address2": "البرشاء الأولى, Makani 12345 67890",
     "city": "Dubai",
     "phone_mobile": "+971501234567"
    }
@@ -6593,7 +6902,7 @@
     "phone": "+971501234567",
     "address": {
      "line1": "شقة ١٢٠٣, برج النخيل",
-     "line2": "البرشاء الاولى, Makani 12345 67890",
+     "line2": "البرشاء الأولى, Makani 12345 67890",
      "city": "Dubai",
      "state": "Dubai",
      "country": "AE"
@@ -6801,7 +7110,7 @@
     },
     "address": {
      "address_line_1": "شقة ١٢٠٣, برج النخيل",
-     "address_line_2": "البرشاء الاولى, Makani 12345 67890",
+     "address_line_2": "البرشاء الأولى, Makani 12345 67890",
      "admin_area_2": "Dubai",
      "admin_area_1": "Dubai",
      "country_code": "AE"
@@ -6996,7 +7305,7 @@
    ],
    "out": {
     "address_line1": "شقة ١٢٠٣, برج النخيل",
-    "address_line2": "البرشاء الاولى, Makani 12345 67890",
+    "address_line2": "البرشاء الأولى, Makani 12345 67890",
     "city": "Dubai",
     "state": "Dubai",
     "country": "AE"
@@ -7177,7 +7486,7 @@
    "out": {
     "name": "سارة أحمد",
     "phone": "+971501234567",
-    "street1": "شقة ١٢٠٣, برج النخيل, البرشاء الاولى, Makani 12345 67890",
+    "street1": "شقة ١٢٠٣, برج النخيل, البرشاء الأولى, Makani 12345 67890",
     "city": "Dubai",
     "state": "DU",
     "country": "AE",
@@ -7354,7 +7663,7 @@
    ],
    "out": {
     "city": "Dubai",
-    "address": "شقة ١٢٠٣, برج النخيل, البرشاء الاولى, Makani 12345 67890",
+    "address": "شقة ١٢٠٣, برج النخيل, البرشاء الأولى, Makani 12345 67890",
     "zip": "00000"
    }
   },
@@ -7528,7 +7837,7 @@
     "first_name": "سارة",
     "last_name": "أحمد",
     "line1": "شقة ١٢٠٣, برج النخيل",
-    "line2": "البرشاء الاولى, Makani 12345 67890",
+    "line2": "البرشاء الأولى, Makani 12345 67890",
     "region": "Dubai",
     "city": "Dubai",
     "country_code": "AE",
@@ -7731,7 +8040,7 @@
     "administrativeArea": "Dubai",
     "addressLines": [
      "شقة ١٢٠٣, برج النخيل",
-     "البرشاء الاولى, Makani 12345 67890"
+     "البرشاء الأولى, Makani 12345 67890"
     ],
     "recipients": [
      "سارة أحمد"
@@ -7926,7 +8235,7 @@
    ],
    "out": {
     "@type": "PostalAddress",
-    "streetAddress": "شقة ١٢٠٣, برج النخيل, البرشاء الاولى, Makani 12345 67890",
+    "streetAddress": "شقة ١٢٠٣, برج النخيل, البرشاء الأولى, Makani 12345 67890",
     "addressLocality": "Dubai",
     "addressRegion": "Dubai",
     "addressCountry": "AE"
@@ -8073,7 +8382,7 @@
     "firstName": "Sara",
     "lastName": "Ahmed",
     "address1": "Flat 1203, Palm View Tower, Street 12",
-    "address2": "Al Barsha First, Near the metro station, Makani 12345 67890",
+    "address2": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
     "city": "Dubai",
     "provinceCode": "DU",
     "countryCode": "AE",
@@ -8226,6 +8535,86 @@
     "city": "Abu Dhabi",
     "address": "26, Al Seray Street, Khalifa City",
     "zip": "23251"
+   }
+  },
+  {
+   "fn": "to_platform",
+   "args": [
+    {
+     "recipient": "Sara Ahmed",
+     "phone": "050 123 4567",
+     "emirate": "Dubai",
+     "area": "Al Barsha First",
+     "street": "Street 12",
+     "building": "Palm View Tower",
+     "unit": "Flat 1203",
+     "landmark": "the metro station",
+     "makani": "1234567890"
+    },
+    "shopify"
+   ],
+   "out": {
+    "firstName": "Sara",
+    "lastName": "Ahmed",
+    "address1": "Flat 1203, Palm View Tower, Street 12",
+    "address2": "Near the metro station, Makani 12345 67890, ⁠Al Barsha First",
+    "city": "Dubai",
+    "provinceCode": "DU",
+    "countryCode": "AE",
+    "phone": "+971501234567"
+   }
+  },
+  {
+   "fn": "to_platform",
+   "args": [
+    {
+     "emirate": "Dubai",
+     "area": "Deira",
+     "building": "Tower"
+    },
+    "shopify"
+   ],
+   "out": {
+    "address1": "Tower",
+    "address2": "⁠Deira",
+    "city": "Dubai",
+    "provinceCode": "DU",
+    "countryCode": "AE"
+   }
+  },
+  {
+   "fn": "to_platform",
+   "args": [
+    {
+     "emirate": "Dubai",
+     "area": "Deira",
+     "building": "Tower",
+     "landmark": "Clock Tower"
+    },
+    "shopify"
+   ],
+   "out": {
+    "address1": "Tower",
+    "address2": "Near Clock Tower, ⁠Deira",
+    "city": "Dubai",
+    "provinceCode": "DU",
+    "countryCode": "AE"
+   }
+  },
+  {
+   "fn": "to_platform",
+   "args": [
+    {
+     "emirate": "Dubai",
+     "building": "Tower"
+    },
+    "shopify"
+   ],
+   "out": {
+    "address1": "Tower",
+    "city": "Dubai",
+    "provinceCode": "DU",
+    "countryCode": "AE"
    }
   },
   {
@@ -8741,7 +9130,7 @@
    "args": [],
    "out": {
     "AE-AZ": 39,
-    "AE-DU": 232,
+    "AE-DU": 300,
     "AE-SH": 14,
     "AE-AJ": 4,
     "AE-UQ": 2,
@@ -8757,7 +9146,7 @@
    "out": [
     {
      "en": "Abu Hail",
-     "ar": "ابو هيل"
+     "ar": "أبو هيل"
     },
     {
      "en": "Al Athbah",
@@ -8765,59 +9154,129 @@
     },
     {
      "en": "Al Aweer First",
-     "ar": "العوير الأولى"
+     "ar": "العوير الأولى",
+     "spellings": [
+      "Al Aweer 1",
+      "العوير 1"
+     ]
     },
     {
      "en": "Al Aweer Second",
-     "ar": "العوير الثانية"
+     "ar": "العوير الثانية",
+     "spellings": [
+      "Al Aweer 2",
+      "العوير 2"
+     ]
     },
     {
      "en": "Al Bada",
-     "ar": "البدع"
+     "ar": "البدع",
+     "spellings": [
+      "Al Badaa"
+     ]
     },
     {
      "en": "Al Baraha",
-     "ar": "البراحه"
+     "ar": "البراحة"
+    },
+    {
+     "en": "Al Barari",
+     "ar": "البراري"
+    },
+    {
+     "en": "Al Barsha",
+     "ar": "البرشاء",
+     "spellings": [
+      "Al Barshaa"
+     ]
     },
     {
      "en": "Al Barsha First",
-     "ar": "البرشاء الاولى"
+     "ar": "البرشاء الأولى",
+     "spellings": [
+      "Al Barsha 1",
+      "البرشاء 1"
+     ]
     },
     {
      "en": "Al Barsha Second",
-     "ar": "البرشاء الثانيه"
+     "ar": "البرشاء الثانية",
+     "spellings": [
+      "Al Barsha 2",
+      "البرشاء 2"
+     ]
     },
     {
      "en": "Al Barsha South Fifth",
      "ar": "البرشاء جنوب الخامسة",
      "also_en": "Jumeirah Village Triangle",
-     "also_ar": "قرية جميرا المثلثة"
+     "also_ar": "قرية جميرا المثلثة",
+     "spellings": [
+      "Jumeira Village Triangle",
+      "Al Barsha South 5",
+      "البرشاء جنوب 5"
+     ],
+     "short": [
+      "JVT"
+     ]
     },
     {
      "en": "Al Barsha South Fourth",
      "ar": "البرشاء جنوب الرابعة",
      "also_en": "Jumeirah Village Circle",
-     "also_ar": "قرية جميرا الدائرية"
+     "also_ar": "قرية جميرا الدائرية",
+     "spellings": [
+      "Jumeirah Village Circle Dubai",
+      "Jumeira Village Circle",
+      "Al Barsha South 4",
+      "البرشاء جنوب 4"
+     ],
+     "short": [
+      "JVC"
+     ]
     },
     {
      "en": "Al Barsha Third",
-     "ar": "البرشاء الثالثه"
+     "ar": "البرشاء الثالثة",
+     "spellings": [
+      "Al Barsha 3",
+      "البرشاء 3"
+     ]
     },
     {
      "en": "Al Barshaa South First",
-     "ar": "البرشاء جنوب الاولى"
+     "ar": "البرشاء جنوب الأولى",
+     "spellings": [
+      "Al Barsha South First",
+      "Al Barshaa South 1",
+      "البرشاء جنوب 1",
+      "Al Barsha South 1"
+     ]
     },
     {
      "en": "Al Barshaa South Second",
      "ar": "البرشاء جنوب الثانية",
      "also_en": "Dubai Science Park",
-     "also_ar": "حديقة دبي للعلوم"
+     "also_ar": "حديقة دبي للعلوم",
+     "spellings": [
+      "Al Barsha South Second",
+      "Science Park",
+      "Al Barshaa South 2",
+      "البرشاء جنوب 2",
+      "Al Barsha South 2"
+     ]
     },
     {
      "en": "Al Barshaa South Third",
      "ar": "البرشاء جنوب الثالثة",
      "also_en": "Arjan",
-     "also_ar": "أرجان"
+     "also_ar": "أرجان",
+     "spellings": [
+      "Al Barsha South Third",
+      "Al Barshaa South 3",
+      "البرشاء جنوب 3",
+      "Al Barsha South 3"
+     ]
     },
     {
      "en": "Al Buteen",
@@ -8825,55 +9284,115 @@
     },
     {
      "en": "Al Dhagaya",
-     "ar": "الضغايه"
+     "ar": "الضغاية"
     },
     {
      "en": "Al Eyas",
      "ar": "العياص"
     },
     {
-     "en": "Al Faga'A",
+     "en": "Al Faga'a",
      "ar": "الفقع"
     },
     {
+     "en": "Al Furjan",
+     "ar": "الفرجان"
+    },
+    {
      "en": "Al Garhoud",
-     "ar": "القرهود"
+     "ar": "القرهود",
+     "spellings": [
+      "Garhoud"
+     ]
     },
     {
      "en": "Al Goze First",
-     "ar": "القوز الاولى"
+     "ar": "القوز الأولى",
+     "spellings": [
+      "Al Quoz First",
+      "Al Goze 1",
+      "القوز 1",
+      "Al Quoz 1"
+     ]
     },
     {
      "en": "Al Goze Fourth",
-     "ar": "القوز الرابعه"
+     "ar": "القوز الرابعة",
+     "spellings": [
+      "Al Quoz Fourth",
+      "Al Goze 4",
+      "القوز 4",
+      "Al Quoz 4"
+     ]
     },
     {
      "en": "Al Goze Industrial First",
-     "ar": "القوز الصناعيه الاولى"
+     "ar": "القوز الصناعية الأولى",
+     "spellings": [
+      "Al Quoz Industrial First",
+      "Al Quoz Industrial Area First",
+      "Al Goze Industrial 1",
+      "القوز الصناعية 1",
+      "Al Quoz Industrial 1",
+      "Al Quoz Industrial Area 1"
+     ]
     },
     {
      "en": "Al Goze Industrial Fourth",
-     "ar": "القوز الصناعيه الرابعه"
+     "ar": "القوز الصناعية الرابعة",
+     "spellings": [
+      "Al Quoz Industrial Fourth",
+      "Al Quoz Industrial Area Fourth",
+      "Al Goze Industrial 4",
+      "القوز الصناعية 4",
+      "Al Quoz Industrial 4",
+      "Al Quoz Industrial Area 4"
+     ]
     },
     {
      "en": "Al Goze Industrial Second",
-     "ar": "القوز الصناعيه الثانيه"
+     "ar": "القوز الصناعية الثانية",
+     "spellings": [
+      "Al Quoz Industrial Second",
+      "Al Quoz Industrial Area Second",
+      "Al Goze Industrial 2",
+      "القوز الصناعية 2",
+      "Al Quoz Industrial 2",
+      "Al Quoz Industrial Area 2"
+     ]
     },
     {
      "en": "Al Goze Industrial Third",
-     "ar": "القوز الصناعيه الثالثه"
+     "ar": "القوز الصناعية الثالثة",
+     "spellings": [
+      "Al Quoz Industrial Third",
+      "Al Quoz Industrial Area Third",
+      "Al Goze Industrial 3",
+      "القوز الصناعية 3",
+      "Al Quoz Industrial 3",
+      "Al Quoz Industrial Area 3"
+     ]
     },
     {
      "en": "Al Goze Third",
-     "ar": "القوز الثالثه"
+     "ar": "القوز الثالثة",
+     "spellings": [
+      "Al Quoz Third",
+      "Al Goze 3",
+      "القوز 3",
+      "Al Quoz 3"
+     ]
     },
     {
      "en": "Al Hamriya",
-     "ar": "الحمريه"
+     "ar": "الحمرية",
+     "spellings": [
+      "Hamriya"
+     ]
     },
     {
      "en": "Al Hamriya Port",
-     "ar": "ميناء الحمريه"
+     "ar": "ميناء الحمرية"
     },
     {
      "en": "Al Hathmah",
@@ -8881,75 +9400,138 @@
     },
     {
      "en": "Al Hebiah Fifth",
-     "ar": "الحبيه الخامسة"
+     "ar": "الحبية الخامسة",
+     "spellings": [
+      "Al Hebiah 5",
+      "الحبية 5"
+     ]
     },
     {
      "en": "Al Hebiah First",
-     "ar": "الحبيه الاولى",
+     "ar": "الحبية الأولى",
      "also_en": "Motor City",
-     "also_ar": "موتور ستي"
+     "also_ar": "موتور سيتي",
+     "spellings": [
+      "Dubai Motor City",
+      "مدينة دبي للسيارات",
+      "Al Hebiah 1",
+      "الحبية 1"
+     ]
     },
     {
      "en": "Al Hebiah Fourth",
-     "ar": "الحبيه الرابعة"
+     "ar": "الحبية الرابعة",
+     "spellings": [
+      "Al Hebiah 4",
+      "الحبية 4"
+     ]
     },
     {
      "en": "Al Hebiah Second",
-     "ar": "الحبيه الثانية",
+     "ar": "الحبية الثانية",
      "also_en": "Dubai Studio City",
-     "also_ar": "مدينة دبي للستديو"
+     "also_ar": "مدينة دبي للاستوديوهات",
+     "spellings": [
+      "Studio City",
+      "Al Hebiah 2",
+      "الحبية 2"
+     ]
     },
     {
      "en": "Al Hebiah Sixth",
-     "ar": "الحبيه السادسة",
+     "ar": "الحبية السادسة",
      "also_en": "Mudon",
-     "also_ar": "مدن"
+     "also_ar": "مدن",
+     "spellings": [
+      "Al Hebiah 6",
+      "الحبية 6"
+     ]
     },
     {
      "en": "Al Hebiah Third",
      "ar": "الحبية الثالثة",
-     "also_en": "Damac Hills",
-     "also_ar": "داماك هيلز"
+     "also_en": "DAMAC Hills",
+     "also_ar": "داماك هيلز",
+     "spellings": [
+      "DAMAC Hills 1",
+      "Al Hebiah 3",
+      "الحبية 3"
+     ]
     },
     {
      "en": "Al Hudaiba",
-     "ar": "الحضيبه"
+     "ar": "الحضيبة"
     },
     {
      "en": "Al Jadaf",
-     "ar": "الجداف"
+     "ar": "الجداف",
+     "spellings": [
+      "Al Jaddaf"
+     ]
     },
     {
      "en": "Al Jafliya",
-     "ar": "الجافليه"
+     "ar": "الجافلية",
+     "spellings": [
+      "Al Jafiliya",
+      "Al Jafilia"
+     ]
     },
     {
      "en": "Al Karama",
-     "ar": "الكرامه"
+     "ar": "الكرامة",
+     "spellings": [
+      "Karama"
+     ]
     },
     {
      "en": "Al Khabeesi",
-     "ar": "الخبيصى"
+     "ar": "الخبيصي",
+     "spellings": [
+      "Al Khabaisi",
+      "Al Khabisi"
+     ]
     },
     {
      "en": "Al Khairan First",
      "ar": "الخيران الأولى",
      "also_en": "Dubai Creek Harbour",
-     "also_ar": "خور دبي"
+     "also_ar": "خور دبي",
+     "spellings": [
+      "Dubai Creek Harbor",
+      "Creek Harbour",
+      "Al Khairan 1",
+      "الخيران 1"
+     ]
+    },
+    {
+     "en": "Al Khawaneej",
+     "ar": "الخوانيج"
     },
     {
      "en": "Al Khawaneej First",
-     "ar": "الخوانيج الأولى"
+     "ar": "الخوانيج الأولى",
+     "spellings": [
+      "Al Khawaneej 1",
+      "الخوانيج 1"
+     ]
     },
     {
      "en": "Al Khawaneej Second",
-     "ar": "الخوانيج الثانية"
+     "ar": "الخوانيج الثانية",
+     "spellings": [
+      "Al Khawaneej 2",
+      "الخوانيج 2"
+     ]
     },
     {
      "en": "Al Kheeran",
      "ar": "الخيران",
-     "also_en": "Festival City",
-     "also_ar": "فستيفال ستي"
+     "also_en": "Dubai Festival City",
+     "also_ar": "دبي فيستيفال سيتي",
+     "spellings": [
+      "Festival City"
+     ]
     },
     {
      "en": "Al Kifaf",
@@ -8967,7 +9549,7 @@
     },
     {
      "en": "Al Lusaily",
-     "ar": "اللسيلى"
+     "ar": "اللسيلي"
     },
     {
      "en": "Al Maha",
@@ -8975,15 +9557,21 @@
     },
     {
      "en": "Al Mamzer",
-     "ar": "الممزر"
+     "ar": "الممزر",
+     "spellings": [
+      "Al Mamzar"
+     ]
     },
     {
      "en": "Al Manara",
-     "ar": "المناره"
+     "ar": "المنارة"
     },
     {
      "en": "Al Mararr",
-     "ar": "المرر"
+     "ar": "المرر",
+     "spellings": [
+      "Al Murar"
+     ]
     },
     {
      "en": "Al Marmoom",
@@ -8998,68 +9586,147 @@
      "ar": "المريال"
     },
     {
+     "en": "Al Mizhar",
+     "ar": "المزهر"
+    },
+    {
      "en": "Al Mizhar First",
-     "ar": "المزهر الاولى"
+     "ar": "المزهر الأولى",
+     "spellings": [
+      "Al Mizhar 1",
+      "المزهر 1"
+     ]
     },
     {
      "en": "Al Mizhar Fourth",
-     "ar": "المزهر الرابعة"
+     "ar": "المزهر الرابعة",
+     "spellings": [
+      "Al Mizhar 4",
+      "المزهر 4"
+     ]
     },
     {
      "en": "Al Mizhar Second",
-     "ar": "المزهر الثانيه"
+     "ar": "المزهر الثانية",
+     "spellings": [
+      "Al Mizhar 2",
+      "المزهر 2"
+     ]
     },
     {
      "en": "Al Mizhar Third",
-     "ar": "المزهر الثالثة"
+     "ar": "المزهر الثالثة",
+     "spellings": [
+      "Al Mizhar 3",
+      "المزهر 3"
+     ]
     },
     {
      "en": "Al Murqabat",
-     "ar": "المرقبات"
+     "ar": "المرقبات",
+     "spellings": [
+      "Al Muraqqabat"
+     ]
     },
     {
      "en": "Al Muteena",
-     "ar": "المطينه"
+     "ar": "المطينة"
+    },
+    {
+     "en": "Al Nahda",
+     "ar": "النهدة",
+     "spellings": [
+      "Al Nahda Dubai",
+      "Al Nahdah"
+     ]
     },
     {
      "en": "Al Nahda First",
-     "ar": "النهده الاولى"
+     "ar": "النهدة الأولى",
+     "spellings": [
+      "Al Nahda 1",
+      "النهدة 1"
+     ]
     },
     {
      "en": "Al Nahda Second",
-     "ar": "النهده الثانيه"
+     "ar": "النهدة الثانية",
+     "spellings": [
+      "Al Nahda 2",
+      "النهدة 2"
+     ]
     },
     {
      "en": "Al Oshoosh",
      "ar": "العشوش"
     },
     {
+     "en": "Al Quoz",
+     "ar": "القوز",
+     "spellings": [
+      "Al Qouz",
+      "Al Qoaz",
+      "Al Goze"
+     ]
+    },
+    {
+     "en": "Al Quoz Industrial Area",
+     "ar": "القوز الصناعية",
+     "spellings": [
+      "Al Quoz Industrial"
+     ]
+    },
+    {
      "en": "Al Qusais",
-     "ar": "القصيص"
+     "ar": "القصيص",
+     "spellings": [
+      "Qusais",
+      "Al Ghusais"
+     ]
     },
     {
      "en": "Al Qusais Industrial Fifth",
-     "ar": "القصيص الصناعيه الخامسه"
+     "ar": "القصيص الصناعية الخامسة",
+     "spellings": [
+      "Al Qusais Industrial 5",
+      "القصيص الصناعية 5"
+     ]
     },
     {
      "en": "Al Qusais Industrial First",
-     "ar": "القصيص الصناعيه الاولى"
+     "ar": "القصيص الصناعية الأولى",
+     "spellings": [
+      "Al Qusais Industrial 1",
+      "القصيص الصناعية 1"
+     ]
     },
     {
      "en": "Al Qusais Industrial Fourth",
-     "ar": "القصيص الصناعيه الرابعه"
+     "ar": "القصيص الصناعية الرابعة",
+     "spellings": [
+      "Al Qusais Industrial 4",
+      "القصيص الصناعية 4"
+     ]
     },
     {
      "en": "Al Qusais Industrial Second",
-     "ar": "القصيص الصناعيه الثانيه"
+     "ar": "القصيص الصناعية الثانية",
+     "spellings": [
+      "Al Qusais Industrial 2",
+      "القصيص الصناعية 2"
+     ]
     },
     {
      "en": "Al Qusais Industrial Third",
-     "ar": "القصيص الصناعيه الثالثه"
+     "ar": "القصيص الصناعية الثالثة",
+     "spellings": [
+      "Al Qusais Industrial 3",
+      "القصيص الصناعية 3"
+     ]
     },
     {
      "en": "Al Raffa",
-     "ar": "الرفاعه"
+     "ar": "الرفاعة"
     },
     {
      "en": "Al Ras",
@@ -9067,153 +9734,328 @@
     },
     {
      "en": "Al Rashidiya",
-     "ar": "الراشديه"
+     "ar": "الراشدية",
+     "spellings": [
+      "Rashidiya",
+      "Al Rashidya"
+     ]
     },
     {
      "en": "Al Rega",
-     "ar": "الرقه"
+     "ar": "الرقة",
+     "spellings": [
+      "Al Rigga"
+     ]
     },
     {
      "en": "Al Rowaiyah First",
-     "ar": "الروية الأولى"
+     "ar": "الروية الأولى",
+     "spellings": [
+      "Al Rowaiyah 1",
+      "الروية 1"
+     ]
     },
     {
      "en": "Al Rowaiyah Second",
-     "ar": "الروية الثانية"
+     "ar": "الروية الثانية",
+     "spellings": [
+      "Al Rowaiyah 2",
+      "الروية 2"
+     ]
     },
     {
      "en": "Al Rowaiyah Third",
-     "ar": "الرويه الثالثه"
+     "ar": "الروية الثالثة",
+     "spellings": [
+      "Al Rowaiyah 3",
+      "الروية 3"
+     ]
     },
     {
      "en": "Al Ruwayyah",
-     "ar": "الرويه"
+     "ar": "الروية"
     },
     {
      "en": "Al Sabkha",
-     "ar": "السبخه"
+     "ar": "السبخة"
+    },
+    {
+     "en": "Al Safa",
+     "ar": "الصفا",
+     "spellings": [
+      "Al Saffa"
+     ]
     },
     {
      "en": "Al Saffa First",
-     "ar": "الصفا الاولى"
+     "ar": "الصفا الأولى",
+     "spellings": [
+      "Al Safa First",
+      "Al Saffa 1",
+      "الصفا 1",
+      "Al Safa 1"
+     ]
     },
     {
      "en": "Al Saffa Second",
-     "ar": "الصفا الثانيه"
+     "ar": "الصفا الثانية",
+     "spellings": [
+      "Al Safa Second",
+      "Al Saffa 2",
+      "الصفا 2",
+      "Al Safa 2"
+     ]
     },
     {
      "en": "Al Safouh First",
-     "ar": "الصفوح الاولى",
+     "ar": "الصفوح الأولى",
      "also_en": "Sufouh Gardens",
-     "also_ar": "حدائق الصفوح"
+     "also_ar": "حدائق الصفوح",
+     "spellings": [
+      "Al Sufouh First",
+      "Al Safouh 1",
+      "الصفوح 1",
+      "Al Sufouh 1"
+     ]
     },
     {
      "en": "Al Safouh Second",
-     "ar": "الصفوح الثانيه",
-     "also_en": "Site A",
-     "also_ar": "الموقع أ"
+     "ar": "الصفوح الثانية",
+     "spellings": [
+      "Al Sufouh Second",
+      "Al Safouh 2",
+      "الصفوح 2",
+      "Al Sufouh 2"
+     ]
     },
     {
      "en": "Al Satwa",
-     "ar": "السطوه",
+     "ar": "السطوة",
      "also_en": "Jumeirah Garden City",
-     "also_ar": "جميرا جاردن سيتي"
+     "also_ar": "جميرا جاردن سيتي",
+     "spellings": [
+      "Satwa"
+     ]
+    },
+    {
+     "en": "Al Sufouh",
+     "ar": "الصفوح",
+     "spellings": [
+      "Al Safouh"
+     ]
     },
     {
      "en": "Al Suq Al Kabeer",
-     "ar": "السوق الكبير"
+     "ar": "السوق الكبير",
+     "spellings": [
+      "Al Souq Al Kabir",
+      "Al Souk Al Kabir"
+     ]
     },
     {
      "en": "Al Thanayah Fourth",
-     "ar": "الثنيه الرابعة",
+     "ar": "الثنية الرابعة",
      "also_en": "Emirates Living",
-     "also_ar": "روعة الإمارات"
+     "also_ar": "روعة الإمارات",
+     "spellings": [
+      "Al Thanayah 4",
+      "الثنية 4"
+     ]
     },
     {
      "en": "Al Thanyah Fifth",
-     "ar": "الثنيه الخامسة"
+     "ar": "الثنية الخامسة",
+     "spellings": [
+      "Al Thanyah 5",
+      "الثنية 5"
+     ]
     },
     {
      "en": "Al Thanyah First",
-     "ar": "الثنيه الأولى",
+     "ar": "الثنية الأولى",
      "also_en": "Barsha Heights",
-     "also_ar": "مرتفعات برشا"
+     "also_ar": "مرتفعات برشا",
+     "spellings": [
+      "TECOM",
+      "Al Barsha Heights",
+      "تيكوم",
+      "Al Thanyah 1",
+      "الثنية 1"
+     ]
     },
     {
      "en": "Al Thanyah Second",
-     "ar": "الثنيه الثانية"
+     "ar": "الثنية الثانية",
+     "spellings": [
+      "Al Thanyah 2",
+      "الثنية 2"
+     ]
     },
     {
      "en": "Al Thanyah Third",
-     "ar": "الثنيه الثالثة"
+     "ar": "الثنية الثالثة",
+     "spellings": [
+      "Al Thanyah 3",
+      "الثنية 3"
+     ]
     },
     {
      "en": "Al Ttay",
      "ar": "الطي"
     },
     {
+     "en": "Al Twar",
+     "ar": "الطوار",
+     "spellings": [
+      "Al Tawar"
+     ]
+    },
+    {
      "en": "Al Twar Fifth",
-     "ar": "الطوار الخامسة"
+     "ar": "الطوار الخامسة",
+     "spellings": [
+      "Al Tawar Fifth",
+      "Al Twar 5",
+      "الطوار 5",
+      "Al Tawar 5"
+     ]
     },
     {
      "en": "Al Twar First",
-     "ar": "الطوار الاولى"
+     "ar": "الطوار الأولى",
+     "spellings": [
+      "Al Tawar First",
+      "Al Twar 1",
+      "الطوار 1",
+      "Al Tawar 1"
+     ]
     },
     {
      "en": "Al Twar Fourth",
-     "ar": "الطوار الرابعة"
+     "ar": "الطوار الرابعة",
+     "spellings": [
+      "Al Tawar Fourth",
+      "Al Twar 4",
+      "الطوار 4",
+      "Al Tawar 4"
+     ]
     },
     {
      "en": "Al Twar Second",
-     "ar": "الطوار الثانيه"
+     "ar": "الطوار الثانية",
+     "spellings": [
+      "Al Tawar Second",
+      "Al Twar 2",
+      "الطوار 2",
+      "Al Tawar 2"
+     ]
     },
     {
      "en": "Al Twar Third",
-     "ar": "الطوار الثالثه"
+     "ar": "الطوار الثالثة",
+     "spellings": [
+      "Al Tawar Third",
+      "Al Twar 3",
+      "الطوار 3",
+      "Al Tawar 3"
+     ]
     },
     {
      "en": "Al Waheda",
-     "ar": "الوحيده"
+     "ar": "الوحيدة",
+     "spellings": [
+      "Al Wuheida"
+     ]
     },
     {
      "en": "Al Wajehah Al Bhariyah",
      "ar": "الواجهة البحرية"
     },
     {
+     "en": "Al Warqa",
+     "ar": "الورقاء",
+     "spellings": [
+      "Al Warqaa"
+     ]
+    },
+    {
      "en": "Al Warqa Fifth",
-     "ar": "الورقاء الخامسة"
+     "ar": "الورقاء الخامسة",
+     "spellings": [
+      "Al Warqaa Fifth",
+      "Al Warqa 5",
+      "الورقاء 5",
+      "Al Warqaa 5"
+     ]
     },
     {
      "en": "Al Warqa First",
-     "ar": "الورقاء الاولى"
+     "ar": "الورقاء الأولى",
+     "spellings": [
+      "Al Warqaa First",
+      "Al Warqa 1",
+      "الورقاء 1",
+      "Al Warqaa 1"
+     ]
     },
     {
      "en": "Al Warqa Fourth",
-     "ar": "الورقاء الرابعه"
+     "ar": "الورقاء الرابعة",
+     "spellings": [
+      "Al Warqaa Fourth",
+      "Al Warqa 4",
+      "الورقاء 4",
+      "Al Warqaa 4"
+     ]
     },
     {
      "en": "Al Warqa Second",
-     "ar": "الورقاء الثانيه"
+     "ar": "الورقاء الثانية",
+     "spellings": [
+      "Al Warqaa Second",
+      "Al Warqa 2",
+      "الورقاء 2",
+      "Al Warqaa 2"
+     ]
     },
     {
      "en": "Al Warqa Third",
-     "ar": "الورقاء الثالثه"
+     "ar": "الورقاء الثالثة",
+     "spellings": [
+      "Al Warqaa Third",
+      "Al Warqa 3",
+      "الورقاء 3",
+      "Al Warqaa 3"
+     ]
     },
     {
      "en": "Al Warsan First",
-     "ar": "ورسان الاولى",
+     "ar": "ورسان الأولى",
      "also_en": "International City Phase 1",
-     "also_ar": "المدينة العالمية - المرحلة الاولى"
+     "also_ar": "المدينة العالمية - المرحلة الأولى",
+     "spellings": [
+      "International City 1",
+      "Al Warsan 1",
+      "ورسان 1"
+     ]
     },
     {
      "en": "Al Warsan Second",
-     "ar": "ورسان الثانيه",
+     "ar": "ورسان الثانية",
      "also_en": "Al Warsan Industrial",
-     "also_ar": "الورسان الصناعية"
+     "also_ar": "الورسان الصناعية",
+     "spellings": [
+      "Al Warsan 2",
+      "ورسان 2"
+     ]
     },
     {
      "en": "Al Warsan Third",
-     "ar": "ورسان الثالثه"
+     "ar": "ورسان الثالثة",
+     "spellings": [
+      "Al Warsan 3",
+      "ورسان 3"
+     ]
     },
     {
      "en": "Al Wasl",
@@ -9231,7 +10073,10 @@
      "en": "Al Yelayiss 2",
      "ar": "اليلايس 2",
      "also_en": "Town Square",
-     "also_ar": "تاون سكوير"
+     "also_ar": "تاون سكوير",
+     "spellings": [
+      "Town Square Dubai"
+     ]
     },
     {
      "en": "Al Yelayiss 3",
@@ -9247,21 +10092,21 @@
     },
     {
      "en": "Al Yufrah 1",
-     "ar": "اليفره 1",
+     "ar": "اليفرة 1",
      "also_en": "The Valley",
      "also_ar": "ذا فالي"
     },
     {
      "en": "Al Yufrah 2",
-     "ar": "اليفره 2"
+     "ar": "اليفرة 2"
     },
     {
      "en": "Al Yufrah 3",
-     "ar": "اليفره 3"
+     "ar": "اليفرة 3"
     },
     {
      "en": "Al Yufrah 4",
-     "ar": "اليفره 4"
+     "ar": "اليفرة 4"
     },
     {
      "en": "Al-Cornich",
@@ -9272,41 +10117,274 @@
      "ar": "نخلي"
     },
     {
+     "en": "Arabian Ranches",
+     "ar": "المرابع العربية"
+    },
+    {
+     "en": "Arabian Ranches 2",
+     "ar": "المرابع العربية 2",
+     "spellings": [
+      "Arabian Ranches II"
+     ]
+    },
+    {
+     "en": "Arabian Ranches 3",
+     "ar": "المرابع العربية 3",
+     "spellings": [
+      "Arabian Ranches III"
+     ]
+    },
+    {
+     "en": "Bluewaters Island",
+     "ar": "جزيرة بلوواترز",
+     "spellings": [
+      "Bluewaters",
+      "Blue Waters Island",
+      "جزيرة بلووترز",
+      "جزيرة بلو ووترز"
+     ]
+    },
+    {
      "en": "Bukadra",
      "ar": "بوكدرة"
     },
     {
+     "en": "Bur Dubai",
+     "ar": "بر دبي"
+    },
+    {
      "en": "Burj Khalifa",
      "ar": "برج خليفة",
-     "also_en": "DownTown Dubai",
-     "also_ar": "داون تاون دبي"
+     "also_en": "Downtown Dubai",
+     "also_ar": "داون تاون دبي",
+     "spellings": [
+      "Downtown",
+      "Downtown Burj Khalifa",
+      "وسط مدينة دبي"
+     ]
     },
     {
      "en": "Business Bay",
-     "ar": "الخليج التجارى"
+     "ar": "الخليج التجاري",
+     "spellings": [
+      "Al Khaleej Al Tejari"
+     ]
+    },
+    {
+     "en": "City Walk",
+     "ar": "سيتي ووك",
+     "spellings": [
+      "City Walk Dubai"
+     ]
     },
     {
      "en": "Cornich Deira",
-     "ar": "كورنيش ديره"
+     "ar": "كورنيش ديرة",
+     "spellings": [
+      "Corniche Deira",
+      "Deira Corniche"
+     ]
+    },
+    {
+     "en": "DAMAC Lagoons",
+     "ar": "داماك لاغونز",
+     "spellings": [
+      "داماك لاغون"
+     ]
+    },
+    {
+     "en": "Deira",
+     "ar": "ديرة"
+    },
+    {
+     "en": "Discovery Gardens",
+     "ar": "ديسكفري جاردنز",
+     "spellings": [
+      "الحدائق المكتشفة"
+     ]
+    },
+    {
+     "en": "Dubai Design District",
+     "ar": "حي دبي للتصميم",
+     "short": [
+      "D3"
+     ]
+    },
+    {
+     "en": "Dubai Harbour",
+     "ar": "دبي هاربر",
+     "spellings": [
+      "Dubai Harbor"
+     ]
+    },
+    {
+     "en": "Dubai Healthcare City",
+     "ar": "مدينة دبي الطبية",
+     "spellings": [
+      "Dubai Health Care City"
+     ],
+     "short": [
+      "DHCC"
+     ]
+    },
+    {
+     "en": "Dubai Hills Estate",
+     "ar": "دبي هيلز استيت",
+     "spellings": [
+      "Dubai Hills",
+      "دبي هيلز"
+     ],
+     "short": [
+      "DHE"
+     ]
+    },
+    {
+     "en": "Dubai Industrial City",
+     "ar": "مدينة دبي الصناعية"
+    },
+    {
+     "en": "Dubai International Academic City",
+     "ar": "مدينة دبي الأكاديمية العالمية",
+     "spellings": [
+      "Dubai Academic City",
+      "Academic City"
+     ],
+     "short": [
+      "DIAC"
+     ]
     },
     {
      "en": "Dubai International Airport",
      "ar": "مطار دبي الدولي"
     },
     {
+     "en": "Dubai International Financial Centre",
+     "ar": "مركز دبي المالي العالمي",
+     "spellings": [
+      "Dubai International Financial Center",
+      "مركز دبي المالي الدولي"
+     ],
+     "short": [
+      "DIFC"
+     ]
+    },
+    {
+     "en": "Dubai Internet City",
+     "ar": "مدينة دبي للإنترنت",
+     "short": [
+      "DIC"
+     ]
+    },
+    {
+     "en": "Dubai Investment Park",
+     "ar": "مجمع دبي للاستثمار",
+     "spellings": [
+      "Dubai Investments Park"
+     ],
+     "short": [
+      "DIP"
+     ]
+    },
+    {
      "en": "Dubai Investment Park First",
-     "ar": "مجمع دبي للاستثمار الاول"
+     "ar": "مجمع دبي للاستثمار الأول",
+     "spellings": [
+      "Dubai Investments Park 1",
+      "Dubai Investments Park First",
+      "Dubai Investment Park 1",
+      "Dubai Investments Park 1"
+     ],
+     "short": [
+      "DIP 1"
+     ]
     },
     {
      "en": "Dubai Investment Park Second",
-     "ar": "مجمع دبي للاستثمار الثاني"
+     "ar": "مجمع دبي للاستثمار الثاني",
+     "spellings": [
+      "Dubai Investments Park 2",
+      "Dubai Investments Park Second",
+      "Dubai Investment Park 2",
+      "Dubai Investments Park 2"
+     ],
+     "short": [
+      "DIP 2"
+     ]
+    },
+    {
+     "en": "Dubai Marina",
+     "ar": "دبي مارينا",
+     "spellings": [
+      "Marina Dubai",
+      "مارينا دبي"
+     ]
+    },
+    {
+     "en": "Dubai Media City",
+     "ar": "مدينة دبي للإعلام",
+     "short": [
+      "DMC"
+     ]
+    },
+    {
+     "en": "Dubai Production City",
+     "ar": "مدينة دبي للإنتاج",
+     "spellings": [
+      "International Media Production Zone",
+      "المنطقة العالمية للإنتاج الإعلامي"
+     ],
+     "short": [
+      "IMPZ"
+     ]
+    },
+    {
+     "en": "Dubai South",
+     "ar": "دبي الجنوب"
+    },
+    {
+     "en": "Dubai Sports City",
+     "ar": "مدينة دبي الرياضية",
+     "short": [
+      "DSC"
+     ]
+    },
+    {
+     "en": "Dubailand",
+     "ar": "دبي لاند"
+    },
+    {
+     "en": "Dubailand Residence Complex",
+     "ar": "مجمع دبي لاند السكني",
+     "spellings": [
+      "Dubai Land Residence Complex",
+      "Dubai Residence Complex"
+     ],
+     "short": [
+      "DLRC"
+     ]
+    },
+    {
+     "en": "Emaar South",
+     "ar": "إعمار الجنوب"
+    },
+    {
+     "en": "Emirates Hills",
+     "ar": "تلال الإمارات"
+    },
+    {
+     "en": "Expo City Dubai",
+     "ar": "مدينة إكسبو دبي",
+     "spellings": [
+      "Expo City",
+      "مدينة إكسبو"
+     ]
     },
     {
      "en": "Eyal Nasser",
      "ar": "عيال ناصر"
     },
     {
-     "en": "Ghadeer Al tair",
+     "en": "Ghadeer Al Tair",
      "ar": "غدير الطير"
     },
     {
@@ -9315,7 +10393,7 @@
     },
     {
      "en": "Grayteesah",
-     "ar": "قريطيسه"
+     "ar": "قريطيسة"
     },
     {
      "en": "Hadaeq Sheikh Mohammed Bin Rashid",
@@ -9331,11 +10409,19 @@
     },
     {
      "en": "Hessyan First",
-     "ar": "حصيان الاولى"
+     "ar": "حصيان الأولى",
+     "spellings": [
+      "Hessyan 1",
+      "حصيان 1"
+     ]
     },
     {
      "en": "Hessyan Second",
-     "ar": "حصيان الثانية"
+     "ar": "حصيان الثانية",
+     "spellings": [
+      "Hessyan 2",
+      "حصيان 2"
+     ]
     },
     {
      "en": "Hor Al Anz",
@@ -9346,58 +10432,209 @@
      "ar": "هور العنز شرق"
     },
     {
+     "en": "International City",
+     "ar": "المدينة العالمية",
+     "spellings": [
+      "International City Dubai"
+     ]
+    },
+    {
      "en": "Island 2",
      "ar": "جزيرة 2",
-     "also_en": "Jumeira Bay",
-     "also_ar": "جميرا باي"
+     "also_en": "Jumeirah Bay",
+     "also_ar": "جميرا باي",
+     "spellings": [
+      "Jumeira Bay",
+      "Jumeirah Bay Island"
+     ]
     },
     {
      "en": "Jabal Ali",
-     "ar": "جبل على"
+     "ar": "جبل علي"
     },
     {
      "en": "Jabal Ali First",
-     "ar": "جبل علي الأولى"
+     "ar": "جبل علي الأولى",
+     "spellings": [
+      "Jebel Ali First",
+      "Jabal Ali 1",
+      "جبل علي 1",
+      "Jebel Ali 1"
+     ]
     },
     {
      "en": "Jabal Ali Industrial First",
-     "ar": "جبل على الصناعية الأولى"
+     "ar": "جبل علي الصناعية الأولى",
+     "spellings": [
+      "Jebel Ali Industrial First",
+      "Jebel Ali Industrial Area First",
+      "Jabal Ali Industrial 1",
+      "جبل علي الصناعية 1",
+      "Jebel Ali Industrial 1",
+      "Jebel Ali Industrial Area 1"
+     ]
     },
     {
      "en": "Jabal Ali Industrial Second",
-     "ar": "جبل علي الصناعية الثانية"
+     "ar": "جبل علي الصناعية الثانية",
+     "spellings": [
+      "Jebel Ali Industrial Second",
+      "Jebel Ali Industrial Area Second",
+      "Jabal Ali Industrial 2",
+      "جبل علي الصناعية 2",
+      "Jebel Ali Industrial 2",
+      "Jebel Ali Industrial Area 2"
+     ]
     },
     {
      "en": "Jabal Ali Industrial Third",
-     "ar": "جبل علي الصناعية الثالثة"
+     "ar": "جبل علي الصناعية الثالثة",
+     "spellings": [
+      "Jebel Ali Industrial Third",
+      "Jebel Ali Industrial Area Third",
+      "Jabal Ali Industrial 3",
+      "جبل علي الصناعية 3",
+      "Jebel Ali Industrial 3",
+      "Jebel Ali Industrial Area 3"
+     ]
     },
     {
      "en": "Jabal Ali Second",
-     "ar": "جبل علي الثانية"
+     "ar": "جبل علي الثانية",
+     "spellings": [
+      "Jebel Ali Second",
+      "Jabal Ali 2",
+      "جبل علي 2",
+      "Jebel Ali 2"
+     ]
     },
     {
      "en": "Jabal Ali Third",
-     "ar": "جبل علي الثالثة"
+     "ar": "جبل علي الثالثة",
+     "spellings": [
+      "Jebel Ali Third",
+      "Jabal Ali 3",
+      "جبل علي 3",
+      "Jebel Ali 3"
+     ]
+    },
+    {
+     "en": "Jebel Ali",
+     "ar": "جبل علي"
+    },
+    {
+     "en": "Jebel Ali Free Zone",
+     "ar": "المنطقة الحرة لجبل علي",
+     "spellings": [
+      "Jebel Ali Freezone",
+      "المنطقة الحرة في جبل علي"
+     ],
+     "short": [
+      "JAFZA"
+     ]
+    },
+    {
+     "en": "Jebel Ali Village",
+     "ar": "قرية جبل علي",
+     "spellings": [
+      "Jabal Ali Village"
+     ]
     },
     {
      "en": "Jumeira Island 2",
-     "ar": "جزيرة جميرا الثانية"
+     "ar": "جزيرة جميرا الثانية",
+     "spellings": [
+      "جزيرة جميرا 2"
+     ]
     },
     {
      "en": "Jumeira Island First",
-     "ar": "جزيرة جميرا الأولى"
+     "ar": "جزيرة جميرا الأولى",
+     "spellings": [
+      "Jumeira Island 1",
+      "جزيرة جميرا 1"
+     ]
+    },
+    {
+     "en": "Jumeirah",
+     "ar": "جميرا",
+     "spellings": [
+      "Jumeira",
+      "Jumairah",
+      "الجميرا",
+      "جميرة"
+     ]
+    },
+    {
+     "en": "Jumeirah Beach Residence",
+     "ar": "جميرا بيتش ريزيدنس",
+     "spellings": [
+      "Jumeriah Beach Residence",
+      "مساكن شاطئ جميرا"
+     ],
+     "short": [
+      "JBR"
+     ]
     },
     {
      "en": "Jumeirah First",
-     "ar": "جميرا الاولى"
+     "ar": "جميرا الأولى",
+     "spellings": [
+      "Jumeira First",
+      "Jumeirah 1",
+      "جميرا 1",
+      "Jumeira 1"
+     ]
+    },
+    {
+     "en": "Jumeirah Golf Estates",
+     "ar": "عقارات جميرا للجولف",
+     "spellings": [
+      "جميرا غولف للعقارات"
+     ],
+     "short": [
+      "JGE"
+     ]
+    },
+    {
+     "en": "Jumeirah Islands",
+     "ar": "جزر جميرا"
+    },
+    {
+     "en": "Jumeirah Lake Towers",
+     "ar": "أبراج بحيرات جميرا",
+     "spellings": [
+      "Jumeirah Lakes Towers",
+      "أبراج بحيرة جميرا",
+      "أبراج بحيرات الجميرا"
+     ],
+     "short": [
+      "JLT"
+     ]
+    },
+    {
+     "en": "Jumeirah Park",
+     "ar": "جميرا بارك"
     },
     {
      "en": "Jumeirah Second",
-     "ar": "جميرا الثانيه"
+     "ar": "جميرا الثانية",
+     "spellings": [
+      "Jumeira Second",
+      "Jumeirah 2",
+      "جميرا 2",
+      "Jumeira 2"
+     ]
     },
     {
      "en": "Jumeirah Third",
-     "ar": "جميرا الثالثه"
+     "ar": "جميرا الثالثة",
+     "spellings": [
+      "Jumeira Third",
+      "Jumeirah 3",
+      "جميرا 3",
+      "Jumeira 3"
+     ]
     },
     {
      "en": "Le Hemaira",
@@ -9405,11 +10642,23 @@
     },
     {
      "en": "Lehbab First",
-     "ar": "لهباب الاولى"
+     "ar": "لهباب الأولى",
+     "spellings": [
+      "Lehbab 1",
+      "لهباب 1"
+     ]
     },
     {
      "en": "Lehbab Second",
-     "ar": "لهباب الثانية"
+     "ar": "لهباب الثانية",
+     "spellings": [
+      "Lehbab 2",
+      "لهباب 2"
+     ]
+    },
+    {
+     "en": "Liwan",
+     "ar": "ليوان"
     },
     {
      "en": "Madinat Al Mataar",
@@ -9417,7 +10666,10 @@
     },
     {
      "en": "Madinat Dubai Almelaheyah",
-     "ar": "مدينة دبي الملاحية"
+     "ar": "مدينة دبي الملاحية",
+     "spellings": [
+      "Dubai Maritime City"
+     ]
     },
     {
      "en": "Madinat Hind 1",
@@ -9434,16 +10686,23 @@
     {
      "en": "Madinat Hind 4",
      "ar": "مدينة هند 4",
-     "also_en": "Damac Hills 2",
-     "also_ar": "داماك هيليز 2"
+     "also_en": "DAMAC Hills 2",
+     "also_ar": "داماك هيلز 2"
     },
     {
      "en": "Madinat Latifa",
      "ar": "مدينة لطيفة"
     },
     {
+     "en": "Majan",
+     "ar": "ماجان"
+    },
+    {
      "en": "Mankhool",
-     "ar": "منخول"
+     "ar": "منخول",
+     "spellings": [
+      "Al Mankhool"
+     ]
     },
     {
      "en": "Margham",
@@ -9454,24 +10713,64 @@
      "ar": "مرسى دبي"
     },
     {
-     "en": "Me'Aisem First",
-     "ar": "معيصم الأول"
+     "en": "Me'aisem First",
+     "ar": "معيصم الأول",
+     "spellings": [
+      "Me'aisem 1"
+     ]
     },
     {
-     "en": "Me'Aisem Second",
-     "ar": "معيصم الثانية"
+     "en": "Me'aisem Second",
+     "ar": "معيصم الثانية",
+     "spellings": [
+      "Me'aisem 2",
+      "معيصم 2"
+     ]
     },
     {
      "en": "Mena Jabal Ali",
-     "ar": "ميناء جبل علي"
+     "ar": "ميناء جبل علي",
+     "spellings": [
+      "Jebel Ali Port",
+      "Mina Jebel Ali"
+     ]
     },
     {
      "en": "Mereiyeel",
      "ar": "مرييل"
     },
     {
+     "en": "Meydan",
+     "ar": "ميدان",
+     "spellings": [
+      "Meydan City"
+     ]
+    },
+    {
+     "en": "Mina Rashid",
+     "ar": "ميناء راشد",
+     "spellings": [
+      "Port Rashid"
+     ]
+    },
+    {
      "en": "Mirdif",
-     "ar": "مردف"
+     "ar": "مردف",
+     "spellings": [
+      "Mirdiff",
+      "Mirdaf"
+     ]
+    },
+    {
+     "en": "Mohammed Bin Rashid City",
+     "ar": "مدينة محمد بن راشد",
+     "spellings": [
+      "Mohammed Bin Rashid Al Maktoum City"
+     ],
+     "short": [
+      "MBR City",
+      "MBRC"
+     ]
     },
     {
      "en": "Mugatrah",
@@ -9479,23 +10778,72 @@
     },
     {
      "en": "Muhaisanah Fifth",
-     "ar": "محيصنة الخامسة"
+     "ar": "محيصنة الخامسة",
+     "spellings": [
+      "Muhaisnah Fifth",
+      "Al Muhaisnah Fifth",
+      "Muhaisanah 5",
+      "محيصنة 5",
+      "Muhaisnah 5",
+      "Al Muhaisnah 5"
+     ]
     },
     {
      "en": "Muhaisanah First",
-     "ar": "محيصنه الاولى"
+     "ar": "محيصنة الأولى",
+     "spellings": [
+      "Muhaisnah First",
+      "Al Muhaisnah First",
+      "Muhaisanah 1",
+      "محيصنة 1",
+      "Muhaisnah 1",
+      "Al Muhaisnah 1"
+     ]
     },
     {
      "en": "Muhaisanah Fourth",
-     "ar": "محيصنه الرابعه"
+     "ar": "محيصنة الرابعة",
+     "spellings": [
+      "Muhaisnah Fourth",
+      "Al Muhaisnah Fourth",
+      "Muhaisanah 4",
+      "محيصنة 4",
+      "Muhaisnah 4",
+      "Al Muhaisnah 4"
+     ]
     },
     {
      "en": "Muhaisanah Second",
-     "ar": "محيصنه الثانيه"
+     "ar": "محيصنة الثانية",
+     "spellings": [
+      "Muhaisnah Second",
+      "Al Muhaisnah Second",
+      "Muhaisanah 2",
+      "محيصنة 2",
+      "Muhaisnah 2",
+      "Al Muhaisnah 2"
+     ]
     },
     {
      "en": "Muhaisanah Third",
-     "ar": "محيصنه الثالثه"
+     "ar": "محيصنة الثالثة",
+     "spellings": [
+      "Muhaisnah Third",
+      "Al Muhaisnah Third",
+      "Muhaisanah 3",
+      "محيصنة 3",
+      "Muhaisnah 3",
+      "Al Muhaisnah 3"
+     ]
+    },
+    {
+     "en": "Muhaisnah",
+     "ar": "محيصنة",
+     "spellings": [
+      "Al Muhaisnah",
+      "Muhaisanah",
+      "Muhaisna"
+     ]
     },
     {
      "en": "Muragab",
@@ -9507,27 +10855,61 @@
     },
     {
      "en": "Nad Al Hamar",
-     "ar": "ند الحمر"
+     "ar": "ند الحمر",
+     "spellings": [
+      "Nad Al Hammar"
+     ]
+    },
+    {
+     "en": "Nad Al Sheba Gardens",
+     "ar": "ند الشبا جاردنز"
     },
     {
      "en": "Nad Al Shiba",
-     "ar": "ند الشبا"
+     "ar": "ند الشبا",
+     "spellings": [
+      "Nad Al Sheba"
+     ]
     },
     {
      "en": "Nad Al Shiba First",
-     "ar": "ند الشبا الاولى"
+     "ar": "ند الشبا الأولى",
+     "spellings": [
+      "Nad Al Sheba First",
+      "Nad Al Shiba 1",
+      "ند الشبا 1",
+      "Nad Al Sheba 1"
+     ]
     },
     {
      "en": "Nad Al Shiba Fourth",
-     "ar": "ند الشبا الرابعه"
+     "ar": "ند الشبا الرابعة",
+     "spellings": [
+      "Nad Al Sheba Fourth",
+      "Nad Al Shiba 4",
+      "ند الشبا 4",
+      "Nad Al Sheba 4"
+     ]
     },
     {
      "en": "Nad Al Shiba Second",
-     "ar": "ند الشبا الثانيه"
+     "ar": "ند الشبا الثانية",
+     "spellings": [
+      "Nad Al Sheba Second",
+      "Nad Al Shiba 2",
+      "ند الشبا 2",
+      "Nad Al Sheba 2"
+     ]
     },
     {
      "en": "Nad Al Shiba Third",
-     "ar": "ند الشبا الثالثه"
+     "ar": "ند الشبا الثالثة",
+     "spellings": [
+      "Nad Al Sheba Third",
+      "Nad Al Shiba 3",
+      "ند الشبا 3",
+      "Nad Al Sheba 3"
+     ]
     },
     {
      "en": "Nad Shamma",
@@ -9536,8 +10918,15 @@
     {
      "en": "Nadd Hessa",
      "ar": "ند حصة",
-     "also_en": "Silicon Oasis",
-     "also_ar": "واحة السيليكون"
+     "also_en": "Dubai Silicon Oasis",
+     "also_ar": "واحة دبي للسيليكون",
+     "spellings": [
+      "Silicon Oasis",
+      "واحة السيليكون"
+     ],
+     "short": [
+      "DSO"
+     ]
     },
     {
      "en": "Naif",
@@ -9553,47 +10942,84 @@
     },
     {
      "en": "Oud Metha",
-     "ar": "عود ميثا"
+     "ar": "عود ميثا",
+     "spellings": [
+      "Oud Maitha"
+     ]
     },
     {
      "en": "Palm Deira",
-     "ar": "نخلة ديرة"
+     "ar": "نخلة ديرة",
+     "spellings": [
+      "Dubai Islands",
+      "جزر دبي"
+     ]
     },
     {
      "en": "Palm Jabal Ali",
-     "ar": "نخلة جبل علي"
+     "ar": "نخلة جبل علي",
+     "spellings": [
+      "Palm Jebel Ali"
+     ]
     },
     {
      "en": "Palm Jumeirah",
-     "ar": "نخلة جميرا"
+     "ar": "نخلة جميرا",
+     "spellings": [
+      "The Palm Jumeirah",
+      "The Palm"
+     ]
     },
     {
      "en": "Port Saeed",
-     "ar": "بور سعيد"
+     "ar": "بور سعيد",
+     "spellings": [
+      "ميناء سعيد"
+     ]
     },
     {
      "en": "Ras Al Khor",
-     "ar": "راس الخور"
+     "ar": "رأس الخور"
     },
     {
      "en": "Ras Al Khor Industrial First",
-     "ar": "راس الخور الصناعيه الاولى"
+     "ar": "رأس الخور الصناعية الأولى",
+     "spellings": [
+      "Ras Al Khor Industrial 1",
+      "رأس الخور الصناعية 1"
+     ]
     },
     {
      "en": "Ras Al Khor Industrial Second",
-     "ar": "راس الخور الصناعيه الثانيه"
+     "ar": "رأس الخور الصناعية الثانية",
+     "spellings": [
+      "Ras Al Khor Industrial 2",
+      "رأس الخور الصناعية 2"
+     ]
     },
     {
      "en": "Ras Al Khor Industrial Third",
-     "ar": "راس الخور الصناعيه الثالثه"
+     "ar": "رأس الخور الصناعية الثالثة",
+     "spellings": [
+      "Ras Al Khor Industrial 3",
+      "رأس الخور الصناعية 3"
+     ]
     },
     {
      "en": "Rega Al Buteen",
-     "ar": "رقه البطين"
+     "ar": "رقة البطين",
+     "spellings": [
+      "Riggat Al Buteen",
+      "Rigga Al Buteen"
+     ]
     },
     {
      "en": "Remah",
      "ar": "رماح"
+    },
+    {
+     "en": "Remraam",
+     "ar": "رمرام"
     },
     {
      "en": "Saih Aldahal",
@@ -9605,12 +11031,12 @@
     },
     {
      "en": "Saih Shuaelah",
-     "ar": "سيح شعيله"
+     "ar": "سيح شعيلة"
     },
     {
      "en": "Saih Shuaib 1",
      "ar": "سيح شعيب 1",
-     "also_en": "Jabel Ali Hills",
+     "also_en": "Jebel Ali Hills",
      "also_ar": "جبل علي هيلز"
     },
     {
@@ -9627,59 +11053,171 @@
     },
     {
      "en": "Shandagha",
-     "ar": "الشندغه"
+     "ar": "الشندغة",
+     "spellings": [
+      "Al Shindagha"
+     ]
     },
     {
      "en": "Tawaa Al Sayegh",
      "ar": "طوى الصايغ"
     },
     {
+     "en": "The Gardens",
+     "ar": "الحدائق"
+    },
+    {
+     "en": "The Greens",
+     "ar": "الروضة",
+     "spellings": [
+      "Greens"
+     ]
+    },
+    {
+     "en": "The Lakes",
+     "ar": "البحيرات",
+     "spellings": [
+      "Emirates Lakes"
+     ]
+    },
+    {
+     "en": "The Meadows",
+     "ar": "السهول",
+     "spellings": [
+      "Meadows"
+     ]
+    },
+    {
+     "en": "The Sustainable City",
+     "ar": "المدينة المستدامة",
+     "spellings": [
+      "Sustainable City",
+      "ذا ساستينبل سيتي"
+     ]
+    },
+    {
+     "en": "The Villa",
+     "ar": "ذا فيلا"
+    },
+    {
+     "en": "Tilal Al Ghaf",
+     "ar": "تلال الغاف"
+    },
+    {
      "en": "Trade Center First",
-     "ar": "المركز التجارى الاولى"
+     "ar": "المركز التجاري الأول",
+     "spellings": [
+      "Trade Centre First",
+      "Trade Center 1",
+      "Trade Centre 1"
+     ]
     },
     {
      "en": "Trade Center Second",
-     "ar": "المركز التجارى الثانيه"
+     "ar": "المركز التجاري الثاني",
+     "spellings": [
+      "Trade Centre Second",
+      "Trade Center 2",
+      "Trade Centre 2"
+     ]
     },
     {
      "en": "Um Al Sheif",
-     "ar": "ام الشيف"
+     "ar": "أم الشيف",
+     "spellings": [
+      "Umm Al Sheif"
+     ]
     },
     {
      "en": "Um Almoameneen",
-     "ar": "ام المؤمنين"
+     "ar": "أم المؤمنين"
     },
     {
      "en": "Um Esalay",
-     "ar": "ام السلي"
+     "ar": "أم السلي"
     },
     {
      "en": "Um Hurair First",
-     "ar": "ام هرير الاولى"
+     "ar": "أم هرير الأولى",
+     "spellings": [
+      "Umm Hurair First",
+      "Um Hurair 1",
+      "أم هرير 1",
+      "Umm Hurair 1"
+     ]
     },
     {
      "en": "Um Hurair Second",
-     "ar": "ام هرير الثانيه"
+     "ar": "أم هرير الثانية",
+     "spellings": [
+      "Umm Hurair Second",
+      "Um Hurair 2",
+      "أم هرير 2",
+      "Umm Hurair 2"
+     ]
     },
     {
      "en": "Um Ramool",
-     "ar": "ام رمول"
+     "ar": "أم رمول",
+     "spellings": [
+      "Umm Ramool"
+     ]
     },
     {
      "en": "Um Suqaim First",
-     "ar": "ام سقيم الاولى"
+     "ar": "أم سقيم الأولى",
+     "spellings": [
+      "Umm Suqeim First",
+      "Umm Suqaim First",
+      "Um Suqaim 1",
+      "أم سقيم 1",
+      "Umm Suqeim 1",
+      "Umm Suqaim 1"
+     ]
     },
     {
      "en": "Um Suqaim Second",
-     "ar": "ام سقيم الثانيه"
+     "ar": "أم سقيم الثانية",
+     "spellings": [
+      "Umm Suqeim Second",
+      "Umm Suqaim Second",
+      "Um Suqaim 2",
+      "أم سقيم 2",
+      "Umm Suqeim 2",
+      "Umm Suqaim 2"
+     ]
     },
     {
      "en": "Um Suqaim Third",
-     "ar": "ام سقيم الثالثه"
+     "ar": "أم سقيم الثالثة",
+     "spellings": [
+      "Umm Suqeim Third",
+      "Umm Suqaim Third",
+      "Um Suqaim 3",
+      "أم سقيم 3",
+      "Umm Suqeim 3",
+      "Umm Suqaim 3"
+     ]
     },
     {
      "en": "Umm Addamin",
      "ar": "أم الدمن"
+    },
+    {
+     "en": "Umm Hurair",
+     "ar": "أم هرير",
+     "spellings": [
+      "Um Hurair"
+     ]
+    },
+    {
+     "en": "Umm Suqeim",
+     "ar": "أم سقيم",
+     "spellings": [
+      "Um Suqaim",
+      "Umm Suqaim",
+      "Um Suqeim"
+     ]
     },
     {
      "en": "Universe Islands",
@@ -9700,8 +11238,8 @@
     {
      "en": "Wadi Al Safa 4",
      "ar": "وادي الصفا 4",
-     "also_en": "City Of Arabia",
-     "also_ar": "ستي اوف ارابيا"
+     "also_en": "City of Arabia",
+     "also_ar": "سيتي أوف أرابيا"
     },
     {
      "en": "Wadi Al Safa 5",
@@ -9710,8 +11248,8 @@
     {
      "en": "Wadi Al Safa 6",
      "ar": "وادي الصفا 6",
-     "also_en": "Arabian Ranches - 1",
-     "also_ar": "المرابع العربية - 1"
+     "also_en": "Arabian Ranches 1",
+     "also_ar": "المرابع العربية 1"
     },
     {
      "en": "Wadi Al Safa 7",
@@ -9721,12 +11259,20 @@
      "en": "Warsan Fourth",
      "ar": "ورسان الرابعة",
      "also_en": "International City Phase 3",
-     "also_ar": "المدينة العالمية - المرحلة الثالثة"
+     "also_ar": "المدينة العالمية - المرحلة الثالثة",
+     "spellings": [
+      "International City 3",
+      "Warsan 4",
+      "ورسان 4"
+     ]
     },
     {
      "en": "World Islands",
      "ar": "جزر العالم",
-     "also_en": "The World"
+     "also_en": "The World",
+     "spellings": [
+      "The World Islands"
+     ]
     },
     {
      "en": "Yaraah",
@@ -9734,11 +11280,31 @@
     },
     {
      "en": "Zaabeel First",
-     "ar": "زعبيل الاولى"
+     "ar": "زعبيل الأولى",
+     "spellings": [
+      "Zabeel First",
+      "Zaabeel 1",
+      "زعبيل 1",
+      "Zabeel 1"
+     ]
     },
     {
      "en": "Zaabeel Second",
-     "ar": "زعبيل الثانيه"
+     "ar": "زعبيل الثانية",
+     "spellings": [
+      "Zabeel Second",
+      "Zaabeel 2",
+      "زعبيل 2",
+      "Zabeel 2"
+     ]
+    },
+    {
+     "en": "Zabeel",
+     "ar": "زعبيل",
+     "spellings": [
+      "Zaabeel",
+      "Za'abeel"
+     ]
     }
    ]
   },
@@ -9982,7 +11548,7 @@
     },
     {
      "en": "Al Manama",
-     "ar": "المنامه"
+     "ar": "المنامة"
     },
     {
      "en": "Masfoot",
@@ -10018,7 +11584,7 @@
    "out": [
     {
      "en": "Al Jazirah Al Hamrah",
-     "ar": "الجزيره الحمراء"
+     "ar": "الجزيرة الحمراء"
     },
     {
      "en": "Al Kharran",
@@ -10062,7 +11628,7 @@
    "out": [
     {
      "en": "Al Ghurfah",
-     "ar": "الغرفه"
+     "ar": "الغرفة"
     },
     {
      "en": "Al Taweyain",
@@ -10070,7 +11636,7 @@
     },
     {
      "en": "Diba Al Fujairah",
-     "ar": "دبا الفجيره"
+     "ar": "دبا الفجيرة"
     },
     {
      "en": "Dibba City",
@@ -10114,9 +11680,1060 @@
    "out": {
     "emirate": "AE-DU",
     "en": "Al Barsha First",
-    "ar": "البرشاء الاولى",
-    "matched": "en"
+    "ar": "البرشاء الأولى",
+    "spellings": [
+     "Al Barsha 1",
+     "البرشاء 1"
+    ],
+    "matched": "en",
+    "name": "Al Barsha First"
    }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai Marina",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Marina",
+    "ar": "دبي مارينا",
+    "spellings": [
+     "Marina Dubai",
+     "مارينا دبي"
+    ],
+    "matched": "en",
+    "name": "Dubai Marina"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Deira",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Deira",
+    "ar": "ديرة",
+    "matched": "en",
+    "name": "Deira"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Bur Dubai",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Bur Dubai",
+    "ar": "بر دبي",
+    "matched": "en",
+    "name": "Bur Dubai"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Barsha",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha",
+    "ar": "البرشاء",
+    "spellings": [
+     "Al Barshaa"
+    ],
+    "matched": "en",
+    "name": "Al Barsha"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Quoz",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Quoz",
+    "ar": "القوز",
+    "spellings": [
+     "Al Qouz",
+     "Al Qoaz",
+     "Al Goze"
+    ],
+    "matched": "en",
+    "name": "Al Quoz"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Discovery Gardens",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Discovery Gardens",
+    "ar": "ديسكفري جاردنز",
+    "spellings": [
+     "الحدائق المكتشفة"
+    ],
+    "matched": "en",
+    "name": "Discovery Gardens"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "International City",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "International City",
+    "ar": "المدينة العالمية",
+    "spellings": [
+     "International City Dubai"
+    ],
+    "matched": "en",
+    "name": "International City"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Arabian Ranches",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Arabian Ranches",
+    "ar": "المرابع العربية",
+    "matched": "en",
+    "name": "Arabian Ranches"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai Hills Estate",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Hills Estate",
+    "ar": "دبي هيلز استيت",
+    "spellings": [
+     "Dubai Hills",
+     "دبي هيلز"
+    ],
+    "short": [
+     "DHE"
+    ],
+    "matched": "en",
+    "name": "Dubai Hills Estate"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jumeirah Beach Residence",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah Beach Residence",
+    "ar": "جميرا بيتش ريزيدنس",
+    "spellings": [
+     "Jumeriah Beach Residence",
+     "مساكن شاطئ جميرا"
+    ],
+    "short": [
+     "JBR"
+    ],
+    "matched": "en",
+    "name": "Jumeirah Beach Residence"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jumeirah Lake Towers",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah Lake Towers",
+    "ar": "أبراج بحيرات جميرا",
+    "spellings": [
+     "Jumeirah Lakes Towers",
+     "أبراج بحيرة جميرا",
+     "أبراج بحيرات الجميرا"
+    ],
+    "short": [
+     "JLT"
+    ],
+    "matched": "en",
+    "name": "Jumeirah Lake Towers"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jumeirah Village Circle",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha South Fourth",
+    "ar": "البرشاء جنوب الرابعة",
+    "also_en": "Jumeirah Village Circle",
+    "also_ar": "قرية جميرا الدائرية",
+    "spellings": [
+     "Jumeirah Village Circle Dubai",
+     "Jumeira Village Circle",
+     "Al Barsha South 4",
+     "البرشاء جنوب 4"
+    ],
+    "short": [
+     "JVC"
+    ],
+    "matched": "also_en",
+    "name": "Jumeirah Village Circle"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai Silicon Oasis",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Nadd Hessa",
+    "ar": "ند حصة",
+    "also_en": "Dubai Silicon Oasis",
+    "also_ar": "واحة دبي للسيليكون",
+    "spellings": [
+     "Silicon Oasis",
+     "واحة السيليكون"
+    ],
+    "short": [
+     "DSO"
+    ],
+    "matched": "also_en",
+    "name": "Dubai Silicon Oasis"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Downtown Dubai",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Burj Khalifa",
+    "ar": "برج خليفة",
+    "also_en": "Downtown Dubai",
+    "also_ar": "داون تاون دبي",
+    "spellings": [
+     "Downtown",
+     "Downtown Burj Khalifa",
+     "وسط مدينة دبي"
+    ],
+    "matched": "also_en",
+    "name": "Downtown Dubai"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai International Financial Centre",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai International Financial Centre",
+    "ar": "مركز دبي المالي العالمي",
+    "spellings": [
+     "Dubai International Financial Center",
+     "مركز دبي المالي الدولي"
+    ],
+    "short": [
+     "DIFC"
+    ],
+    "matched": "en",
+    "name": "Dubai International Financial Centre"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Business Bay",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Business Bay",
+    "ar": "الخليج التجاري",
+    "spellings": [
+     "Al Khaleej Al Tejari"
+    ],
+    "matched": "en",
+    "name": "Business Bay"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Palm Jumeirah",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Palm Jumeirah",
+    "ar": "نخلة جميرا",
+    "spellings": [
+     "The Palm Jumeirah",
+     "The Palm"
+    ],
+    "matched": "en",
+    "name": "Palm Jumeirah"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Mirdif",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Mirdif",
+    "ar": "مردف",
+    "spellings": [
+     "Mirdiff",
+     "Mirdaf"
+    ],
+    "matched": "en",
+    "name": "Mirdif"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Karama",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Karama",
+    "ar": "الكرامة",
+    "spellings": [
+     "Karama"
+    ],
+    "matched": "en",
+    "name": "Al Karama"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Nahda",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Nahda",
+    "ar": "النهدة",
+    "spellings": [
+     "Al Nahda Dubai",
+     "Al Nahdah"
+    ],
+    "matched": "en",
+    "name": "Al Nahda"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai Sports City",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Sports City",
+    "ar": "مدينة دبي الرياضية",
+    "short": [
+     "DSC"
+    ],
+    "matched": "en",
+    "name": "Dubai Sports City"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Motor City",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Hebiah First",
+    "ar": "الحبية الأولى",
+    "also_en": "Motor City",
+    "also_ar": "موتور سيتي",
+    "spellings": [
+     "Dubai Motor City",
+     "مدينة دبي للسيارات",
+     "Al Hebiah 1",
+     "الحبية 1"
+    ],
+    "matched": "also_en",
+    "name": "Motor City"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Umm Suqeim",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Umm Suqeim",
+    "ar": "أم سقيم",
+    "spellings": [
+     "Um Suqaim",
+     "Umm Suqaim",
+     "Um Suqeim"
+    ],
+    "matched": "en",
+    "name": "Umm Suqeim"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jumeirah",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah",
+    "ar": "جميرا",
+    "spellings": [
+     "Jumeira",
+     "Jumairah",
+     "الجميرا",
+     "جميرة"
+    ],
+    "matched": "en",
+    "name": "Jumeirah"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Furjan",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Furjan",
+    "ar": "الفرجان",
+    "matched": "en",
+    "name": "Al Furjan"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai South",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai South",
+    "ar": "دبي الجنوب",
+    "matched": "en",
+    "name": "Dubai South"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jebel Ali",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jebel Ali",
+    "ar": "جبل علي",
+    "matched": "en",
+    "name": "Jebel Ali"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Barsha 1",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha First",
+    "ar": "البرشاء الأولى",
+    "spellings": [
+     "Al Barsha 1",
+     "البرشاء 1"
+    ],
+    "matched": "spellings",
+    "name": "Al Barsha 1"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Quoz 3",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Goze Third",
+    "ar": "القوز الثالثة",
+    "spellings": [
+     "Al Quoz Third",
+     "Al Goze 3",
+     "القوز 3",
+     "Al Quoz 3"
+    ],
+    "matched": "spellings",
+    "name": "Al Quoz 3"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Jumeirah 1",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah First",
+    "ar": "جميرا الأولى",
+    "spellings": [
+     "Jumeira First",
+     "Jumeirah 1",
+     "جميرا 1",
+     "Jumeira 1"
+    ],
+    "matched": "spellings",
+    "name": "Jumeirah 1"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Umm Suqeim 2",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Um Suqaim Second",
+    "ar": "أم سقيم الثانية",
+    "spellings": [
+     "Umm Suqeim Second",
+     "Umm Suqaim Second",
+     "Um Suqaim 2",
+     "أم سقيم 2",
+     "Umm Suqeim 2",
+     "Umm Suqaim 2"
+    ],
+    "matched": "spellings",
+    "name": "Umm Suqeim 2"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Nad Al Sheba 1",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Nad Al Shiba First",
+    "ar": "ند الشبا الأولى",
+    "spellings": [
+     "Nad Al Sheba First",
+     "Nad Al Shiba 1",
+     "ند الشبا 1",
+     "Nad Al Sheba 1"
+    ],
+    "matched": "spellings",
+    "name": "Nad Al Sheba 1"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Jaddaf",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Jadaf",
+    "ar": "الجداف",
+    "spellings": [
+     "Al Jaddaf"
+    ],
+    "matched": "spellings",
+    "name": "Al Jaddaf"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Al Rigga",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Rega",
+    "ar": "الرقة",
+    "spellings": [
+     "Al Rigga"
+    ],
+    "matched": "spellings",
+    "name": "Al Rigga"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Zabeel 1",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Zaabeel First",
+    "ar": "زعبيل الأولى",
+    "spellings": [
+     "Zabeel First",
+     "Zaabeel 1",
+     "زعبيل 1",
+     "Zabeel 1"
+    ],
+    "matched": "spellings",
+    "name": "Zabeel 1"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "Dubai Festival City",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Kheeran",
+    "ar": "الخيران",
+    "also_en": "Dubai Festival City",
+    "also_ar": "دبي فيستيفال سيتي",
+    "spellings": [
+     "Festival City"
+    ],
+    "matched": "also_en",
+    "name": "Dubai Festival City"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "دبي مارينا",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Marina",
+    "ar": "دبي مارينا",
+    "spellings": [
+     "Marina Dubai",
+     "مارينا دبي"
+    ],
+    "matched": "ar",
+    "name": "دبي مارينا"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "ديرة",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Deira",
+    "ar": "ديرة",
+    "matched": "ar",
+    "name": "ديرة"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "البرشاء",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha",
+    "ar": "البرشاء",
+    "spellings": [
+     "Al Barshaa"
+    ],
+    "matched": "ar",
+    "name": "البرشاء"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "البرشاء 1",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha First",
+    "ar": "البرشاء الأولى",
+    "spellings": [
+     "Al Barsha 1",
+     "البرشاء 1"
+    ],
+    "matched": "spellings",
+    "name": "البرشاء 1"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "القوز",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Quoz",
+    "ar": "القوز",
+    "spellings": [
+     "Al Qouz",
+     "Al Qoaz",
+     "Al Goze"
+    ],
+    "matched": "ar",
+    "name": "القوز"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "جميرا",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah",
+    "ar": "جميرا",
+    "spellings": [
+     "Jumeira",
+     "Jumairah",
+     "الجميرا",
+     "جميرة"
+    ],
+    "matched": "ar",
+    "name": "جميرا"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "أبراج بحيرات جميرا",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah Lake Towers",
+    "ar": "أبراج بحيرات جميرا",
+    "spellings": [
+     "Jumeirah Lakes Towers",
+     "أبراج بحيرة جميرا",
+     "أبراج بحيرات الجميرا"
+    ],
+    "short": [
+     "JLT"
+    ],
+    "matched": "ar",
+    "name": "أبراج بحيرات جميرا"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "المدينة العالمية",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "International City",
+    "ar": "المدينة العالمية",
+    "spellings": [
+     "International City Dubai"
+    ],
+    "matched": "ar",
+    "name": "المدينة العالمية"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "واحة دبي للسيليكون",
+    "Dubai"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Nadd Hessa",
+    "ar": "ند حصة",
+    "also_en": "Dubai Silicon Oasis",
+    "also_ar": "واحة دبي للسيليكون",
+    "spellings": [
+     "Silicon Oasis",
+     "واحة السيليكون"
+    ],
+    "short": [
+     "DSO"
+    ],
+    "matched": "also_ar",
+    "name": "واحة دبي للسيليكون"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "JVC"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha South Fourth",
+    "ar": "البرشاء جنوب الرابعة",
+    "also_en": "Jumeirah Village Circle",
+    "also_ar": "قرية جميرا الدائرية",
+    "spellings": [
+     "Jumeirah Village Circle Dubai",
+     "Jumeira Village Circle",
+     "Al Barsha South 4",
+     "البرشاء جنوب 4"
+    ],
+    "short": [
+     "JVC"
+    ],
+    "matched": "short",
+    "name": "Jumeirah Village Circle"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "JVT"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Al Barsha South Fifth",
+    "ar": "البرشاء جنوب الخامسة",
+    "also_en": "Jumeirah Village Triangle",
+    "also_ar": "قرية جميرا المثلثة",
+    "spellings": [
+     "Jumeira Village Triangle",
+     "Al Barsha South 5",
+     "البرشاء جنوب 5"
+    ],
+    "short": [
+     "JVT"
+    ],
+    "matched": "short",
+    "name": "Jumeirah Village Triangle"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "JLT"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah Lake Towers",
+    "ar": "أبراج بحيرات جميرا",
+    "spellings": [
+     "Jumeirah Lakes Towers",
+     "أبراج بحيرة جميرا",
+     "أبراج بحيرات الجميرا"
+    ],
+    "short": [
+     "JLT"
+    ],
+    "matched": "short",
+    "name": "Jumeirah Lake Towers"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "jbr"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Jumeirah Beach Residence",
+    "ar": "جميرا بيتش ريزيدنس",
+    "spellings": [
+     "Jumeriah Beach Residence",
+     "مساكن شاطئ جميرا"
+    ],
+    "short": [
+     "JBR"
+    ],
+    "matched": "short",
+    "name": "Jumeirah Beach Residence"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "DIFC"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai International Financial Centre",
+    "ar": "مركز دبي المالي العالمي",
+    "spellings": [
+     "Dubai International Financial Center",
+     "مركز دبي المالي الدولي"
+    ],
+    "short": [
+     "DIFC"
+    ],
+    "matched": "short",
+    "name": "Dubai International Financial Centre"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "D.I.F.C."
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai International Financial Centre",
+    "ar": "مركز دبي المالي العالمي",
+    "spellings": [
+     "Dubai International Financial Center",
+     "مركز دبي المالي الدولي"
+    ],
+    "short": [
+     "DIFC"
+    ],
+    "matched": "short",
+    "name": "Dubai International Financial Centre"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "DSO"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Nadd Hessa",
+    "ar": "ند حصة",
+    "also_en": "Dubai Silicon Oasis",
+    "also_ar": "واحة دبي للسيليكون",
+    "spellings": [
+     "Silicon Oasis",
+     "واحة السيليكون"
+    ],
+    "short": [
+     "DSO"
+    ],
+    "matched": "short",
+    "name": "Dubai Silicon Oasis"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "DIP"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Investment Park",
+    "ar": "مجمع دبي للاستثمار",
+    "spellings": [
+     "Dubai Investments Park"
+    ],
+    "short": [
+     "DIP"
+    ],
+    "matched": "short",
+    "name": "Dubai Investment Park"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "IMPZ"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Production City",
+    "ar": "مدينة دبي للإنتاج",
+    "spellings": [
+     "International Media Production Zone",
+     "المنطقة العالمية للإنتاج الإعلامي"
+    ],
+    "short": [
+     "IMPZ"
+    ],
+    "matched": "short",
+    "name": "Dubai Production City"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "D3"
+   ],
+   "out": {
+    "emirate": "AE-DU",
+    "en": "Dubai Design District",
+    "ar": "حي دبي للتصميم",
+    "short": [
+     "D3"
+    ],
+    "matched": "short",
+    "name": "Dubai Design District"
+   }
+  },
+  {
+   "fn": "find_area",
+   "args": [
+    "JVC",
+    "Sharjah"
+   ],
+   "out": null
   },
   {
    "fn": "find_area",
@@ -10127,8 +12744,13 @@
    "out": {
     "emirate": "AE-DU",
     "en": "Al Barsha First",
-    "ar": "البرشاء الاولى",
-    "matched": "ar"
+    "ar": "البرشاء الأولى",
+    "spellings": [
+     "Al Barsha 1",
+     "البرشاء 1"
+    ],
+    "matched": "ar",
+    "name": "البرشاء الأولى"
    }
   },
   {
@@ -10142,7 +12764,17 @@
     "ar": "البرشاء جنوب الرابعة",
     "also_en": "Jumeirah Village Circle",
     "also_ar": "قرية جميرا الدائرية",
-    "matched": "also_en"
+    "spellings": [
+     "Jumeirah Village Circle Dubai",
+     "Jumeira Village Circle",
+     "Al Barsha South 4",
+     "البرشاء جنوب 4"
+    ],
+    "short": [
+     "JVC"
+    ],
+    "matched": "also_en",
+    "name": "Jumeirah Village Circle"
    }
   },
   {
@@ -10154,7 +12786,8 @@
     "emirate": "AE-AZ",
     "en": "Khalifa City",
     "ar": "مدينة خليفة",
-    "matched": "en"
+    "matched": "en",
+    "name": "Khalifa City"
    }
   },
   {
@@ -10196,8 +12829,13 @@
    "out": {
     "emirate": "AE-DU",
     "en": "Al Barsha First",
-    "ar": "البرشاء الاولى",
-    "matched": "en"
+    "ar": "البرشاء الأولى",
+    "spellings": [
+     "Al Barsha 1",
+     "البرشاء 1"
+    ],
+    "matched": "en",
+    "name": "Al Barsha First"
    }
   },
   {

@@ -67,7 +67,13 @@ case("normalize_address", [{"area": "Dubai", "building": "Tower"}], lambda r: r[
 case("normalize_address", [{"emirate": "Abu Dhabi", "city": "Al Ain", "area": "al jimi"}], lambda r: r["address"]["city"] == "Al Ain" and r["address"]["area"] == "Al Jimi")
 case("normalize_address", [{"emirate": "Dubai", "city": "DUBAI"}], lambda r: r["address"]["city"] == "" and "city_same_as_emirate" in codes(r["changes"]))
 case("normalize_address", [{"emirate": "Dubai", "area": "jumeirah village circle"}], lambda r: r["address"]["area"] == "Jumeirah Village Circle")
-case("normalize_address", [{"emirate": "Dubai", "area": "JVC"}], lambda r: r["address"]["area"] == "JVC")
+case("normalize_address", [{"emirate": "Dubai", "area": "JVC"}], lambda r: r["address"]["area"] == "Jumeirah Village Circle" and codes(r["changes"])[-1] == "area_recognised")
+case("normalize_address", [{"emirate": "Dubai", "area": "jlt"}], lambda r: r["address"]["area"] == "Jumeirah Lake Towers")
+case("normalize_address", [{"emirate": "Dubai", "area": "al quoz 1"}], lambda r: r["address"]["area"] == "Al Quoz 1")
+# Arabic typed properly stays as typed; the register's hurried spelling is put right
+for typed, kept in (("الخليج التجاري", "الخليج التجاري"), ("البرشاء الأولى", "البرشاء الأولى"), ("الكرامة", "الكرامة"),
+                    ("الخليج التجارى", "الخليج التجاري"), ("البرشاء الاولى", "البرشاء الأولى"), ("الكرامه", "الكرامة")):
+    case("normalize_address", [{"emirate": "دبي", "area": typed}], lambda r, k=kept: r["address"]["area"] == k)
 case("normalize_address", [{"emirate": "Dubai", "area": "  Some   New  Compound "}], lambda r: r["address"]["area"] == "Some New Compound")
 for c in ("UAE", "United Arab Emirates", "u.a.e.", "ARE", "الإمارات العربية المتحدة", "الإمارات", "784", "ae"):
     case("normalize_address", [{"country": c}], lambda r: r["address"]["country"] == "AE")
@@ -143,7 +149,7 @@ case("is_valid_address", [None], lambda r: r is False)
 case("format_address", [HOME], lambda r: r == ["Sara Ahmed", "Flat 1203, Palm View Tower", "Street 12", "Al Barsha First", "Near the metro station", "Makani 12345 67890", "Dubai", "United Arab Emirates"])
 case("format_address", [HOME], lambda r: r[-1] == "Dubai", country=False)
 case("format_address", [HOME], lambda r: r[-1] == "+971 50 123 4567", phone=True)
-case("format_address", [ARABIC], lambda r: r == ["سارة أحمد", "شقة ١٢٠٣، برج النخيل", "البرشاء الاولى", "مكاني \u206612345 67890\u2069", "دبي", "الإمارات العربية المتحدة", "\u2066+971 50 123 4567\u2069"], lang="ar", phone=True)
+case("format_address", [ARABIC], lambda r: r == ["سارة أحمد", "شقة ١٢٠٣، برج النخيل", "البرشاء الأولى", "مكاني \u206612345 67890\u2069", "دبي", "الإمارات العربية المتحدة", "\u2066+971 50 123 4567\u2069"], lang="ar", phone=True)
 case("format_address", [ARABIC], lambda r: "مكاني 12345 67890" in r, lang="ar", marks=False)
 case("format_address", [BOX], lambda r: r == ["Omar Hussain", "Example Trading LLC", "P.O. Box 1234", "Sharjah", "United Arab Emirates"])
 # the layout of the Universal Postal Union's sheet for the UAE
@@ -199,6 +205,10 @@ case("to_platform", [HOME, "tabby"], lambda r: "zip" not in r, postal_code="omit
 case("to_platform", [HOME, "magento"], lambda r: r["postcode"] == "00000" and r["street"] == ["Flat 1203, Palm View Tower, Street 12", "Al Barsha First, Near the metro station, Makani 12345 67890"], postal_code="placeholder")
 case("to_platform", [ONWANI, "paypal"], lambda r: r["address"]["postal_code"] == "23251" and r["address"]["admin_area_2"] == "Abu Dhabi")
 case("to_platform", [ONWANI, "tabby"], lambda r: r["zip"] == "23251")
+case("to_platform", [HOME, "shopify"], lambda r: r["address2"].endswith("\u2060Al Barsha First") and r["address2"].count("\u2060") == 1)
+case("to_platform", [{"emirate": "Dubai", "area": "Deira", "building": "Tower"}, "shopify"], lambda r: r["address2"] == "\u2060Deira" and "zip" not in r)
+case("to_platform", [{"emirate": "Dubai", "area": "Deira", "building": "Tower", "landmark": "Clock Tower"}, "shopify"], lambda r: r["address2"] == "Near Clock Tower, \u2060Deira")
+case("to_platform", [{"emirate": "Dubai", "building": "Tower"}, "shopify"], lambda r: "address2" not in r)
 case("to_platform", [HOME, "google"], lambda r: r["regionCode"] == "AE" and r["administrativeArea"] == "Dubai" and "locality" not in r and r["recipients"] == ["Sara Ahmed"])
 case("to_platform", [{"emirate": "Abu Dhabi", "city": "Al Ain", "building": "Villa 7"}, "google"], lambda r: r["locality"] == "Al Ain")
 case("to_platform", [HOME, "schema_org"], lambda r: r["@type"] == "PostalAddress" and r["addressRegion"] == "Dubai")
@@ -213,11 +223,23 @@ for name in ("Dubai", "DXB", "AE-DU", "du", "دبي", "دبى", "Abu Dhabi", "ا
 for name in ("", None, "Oman", "D", "Emirate of", "دبيي"):
     case("emirate", [name], lambda r: r is None)
 case("emirates", [], lambda r: [e["code"] for e in r] == ["AZ", "DU", "SH", "AJ", "UQ", "RK", "FU"])
-case("area_counts", [], lambda r: r["AE-DU"] == 232 and len(r) == 7 and all(v > 0 for v in r.values()))
+case("area_counts", [], lambda r: r["AE-DU"] == 300 and len(r) == 7 and all(v > 0 for v in r.values()))
 for em in ("Dubai", "AE-AZ", "SHJ", "عجمان", "UAQ", "RAK", "Fujairah"):
     case("areas", [em], lambda r: len(r) > 0 and all(a["en"] for a in r))
 case("areas", ["Oman"], lambda r: r == [])
-case("find_area", ["Al Barsha First", "Dubai"], lambda r: r["ar"] == "البرشاء الاولى" and r["matched"] == "en")
+case("find_area", ["Al Barsha First", "Dubai"], lambda r: r["ar"] == "البرشاء الأولى" and r["matched"] == "en" and r["name"] == "Al Barsha First")
+# the names people type most, and their abbreviations
+for name in ("Dubai Marina", "Deira", "Bur Dubai", "Al Barsha", "Al Quoz", "Discovery Gardens", "International City", "Arabian Ranches", "Dubai Hills Estate",
+             "Jumeirah Beach Residence", "Jumeirah Lake Towers", "Jumeirah Village Circle", "Dubai Silicon Oasis", "Downtown Dubai", "Dubai International Financial Centre",
+             "Business Bay", "Palm Jumeirah", "Mirdif", "Al Karama", "Al Nahda", "Dubai Sports City", "Motor City", "Umm Suqeim", "Jumeirah", "Al Furjan", "Dubai South",
+             "Jebel Ali", "Al Barsha 1", "Al Quoz 3", "Jumeirah 1", "Umm Suqeim 2", "Nad Al Sheba 1", "Al Jaddaf", "Al Rigga", "Zabeel 1", "Dubai Festival City",
+             "دبي مارينا", "ديرة", "البرشاء", "البرشاء 1", "القوز", "جميرا", "أبراج بحيرات جميرا", "المدينة العالمية", "واحة دبي للسيليكون"):
+    case("find_area", [name, "Dubai"], lambda r, n=name: r is not None and r["name"] == n and r["ar"])
+for short, full in (("JVC", "Jumeirah Village Circle"), ("JVT", "Jumeirah Village Triangle"), ("JLT", "Jumeirah Lake Towers"), ("jbr", "Jumeirah Beach Residence"),
+                    ("DIFC", "Dubai International Financial Centre"), ("D.I.F.C.", "Dubai International Financial Centre"), ("DSO", "Dubai Silicon Oasis"),
+                    ("DIP", "Dubai Investment Park"), ("IMPZ", "Dubai Production City"), ("D3", "Dubai Design District")):
+    case("find_area", [short], lambda r, f=full: r["matched"] == "short" and r["name"] == f and r["emirate"] == "AE-DU")
+case("find_area", ["JVC", "Sharjah"], lambda r: r is None)
 case("find_area", ["البرشاء الأولى", "دبي"], lambda r: r["en"] == "Al Barsha First" and r["matched"] == "ar")
 case("find_area", ["jumeirah village circle"], lambda r: r["en"] == "Al Barsha South Fourth" and r["emirate"] == "AE-DU" and r["matched"] == "also_en")
 case("find_area", ["KHALIFA CITY"], lambda r: r["emirate"] == "AE-AZ")

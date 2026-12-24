@@ -39,6 +39,8 @@ def address_parts(address, lang="en"):
 
     line1: flat, building and street (or the P.O. Box when there is nothing else);
     line2: area, landmark, Makani number, P.O. Box;
+    line2_area_last: the same as line2 with the area at the end behind an invisible U+2060, the way
+    Shopify keeps the neighbourhood inside address2;
     lines: [line1, line2] without empty ones; street: the same in one string;
     city: the city if given, otherwise the emirate's name (each emirate is named after its city);
     city_given: only what was given;
@@ -52,14 +54,15 @@ def address_parts(address, lang="en"):
     sep = "\u060c " if ar else ", "
     box = (("\u0635.\u0628 " if ar else "P.O. Box ") + a["po_box"]) if a["po_box"] else ""
     line1 = sep.join(x for x in (a["unit"], a["building"], a["street"]) if x)
-    line2 = sep.join(x for x in (
-        a["area"],
+    besides = [x for x in (
         (("\u0628\u0627\u0644\u0642\u0631\u0628 \u0645\u0646 " if ar else "Near ") + a["landmark"]) if a["landmark"] else "",
         (("\u0645\u0643\u0627\u0646\u064a " if ar else "Makani ") + a["makani"]) if a["makani"] else "",
         box,
-    ) if x)
+    ) if x]
+    line2 = sep.join(([a["area"]] if a["area"] else []) + besides)
+    area_last = ", ".join(besides + [""]) + "\u2060" + a["area"] if a["area"] else line2
     if not line1:
-        line1, line2 = line2, ""
+        line1, line2, area_last = line2, "", ""
     e = next((x for x in EMIRATES if x["iso"] == a["emirate"]), None)
     emirate_name = (e["ar"] if ar else e["en"]) if e else ""
     lines = [x for x in (line1, line2) if x]
@@ -73,6 +76,7 @@ def address_parts(address, lang="en"):
         "phone": a["phone"],
         "line1": line1,
         "line2": line2,
+        "line2_area_last": area_last,
         "lines": lines,
         "street": sep.join(lines),
         "city": a["city"] or emirate_name,

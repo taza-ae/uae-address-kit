@@ -16,7 +16,7 @@ Of 22 systems, 6 require a postal code for the UAE by default, 11 make it option
 | System | Postal code | Emirate | Send when empty | What to know | Read in |
 |---|---|---|---|---|---|
 | WooCommerce (`woocommerce`) | hidden | free text | nothing | Core hides the postcode for AE and has no list of emirates; add one with the woocommerce_states filter (configs/woocommerce). | [WooCommerce source, class-wc-countries.php (get_country_locale)](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-countries.php) |
-| Shopify (`shopify`) | no such field | built-in list | nothing | The AE address format has no zip and the seven emirates are built in with Arabic names. Nothing to change; send the province code. | [Shopify/worldwide, data/regions/AE.yml](https://github.com/Shopify/worldwide/blob/main/data/regions/AE.yml) |
+| Shopify (`shopify`) | no such field | built-in list | nothing | No zip in the AE format; the seven emirates are built in with Arabic names. The neighborhood is a required field of its own at checkout, kept at the end of address2 behind an invisible U+2060. toPlatform() writes the area there; send the province code. | [Shopify/worldwide, data/regions/AE.yml](https://github.com/Shopify/worldwide/blob/main/data/regions/AE.yml) |
 | Magento / Adobe Commerce (`magento`) | **required** | free text | nothing | AE is not in optional_zip_countries on a fresh install, so the postcode is demanded until the country is added there (configs/magento). No emirates in core. | [Magento source, Directory/etc/config.xml (optional_zip_countries)](https://github.com/magento/magento2/blob/2.4-develop/app/code/Magento/Directory/etc/config.xml) |
 | PrestaShop (`prestashop`) | **required** | free text | nothing | The install data marks AE as needing a zip code with no format and has no states; switch the requirement off for the country (configs/prestashop). | [PrestaShop source, install-dev/data/xml/country.xml](https://github.com/PrestaShop/PrestaShop/blob/develop/install-dev/data/xml/country.xml) |
 | OpenCart (`opencart`) | optional | built-in list | nothing | Postcode is not required for AE and seven zones exist, under transliterated names (and the code ADH for Abu Dhabi in 4.0.2.3); rename them in Localisation, Zones. | [OpenCart source, upload/install/opencart.sql (country and zone tables)](https://github.com/opencart/opencart/blob/4.0.2.3/upload/install/opencart.sql) |
@@ -92,7 +92,7 @@ One made-up address, as each mapper writes it.
   "firstName": "Sara",
   "lastName": "Ahmed",
   "address1": "Flat 1203, Palm View Tower",
-  "address2": "Al Barsha First, Makani 12345 67890",
+  "address2": "Makani 12345 67890, ⁠Al Barsha First",
   "city": "Dubai",
   "provinceCode": "DU",
   "countryCode": "AE",

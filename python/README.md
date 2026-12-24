@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taza-ae/uae-address-kit/main/img/cover-dark.webp"><img src="https://raw.githubusercontent.com/taza-ae/uae-address-kit/main/img/cover.webp" alt="UAE address kit by taza.ae: the Taza octopus holds up a card with the title in English and Arabic, a parcel, a door plate and a key." width="100%"></picture></a>
+  <a href="https://taza.ae/?utm_source=pypi&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=readme-cover"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taza-ae/uae-address-kit/main/img/cover-dark.webp"><img src="https://raw.githubusercontent.com/taza-ae/uae-address-kit/main/img/cover.webp" alt="UAE address kit by taza.ae: the Taza octopus holds up a card with the title in English and Arabic, a parcel, a door plate and a key." width="100%"></picture></a>
 </p>
 
 # uae-address-kit: UAE addresses for checkout and sign-up forms, in Python
@@ -10,7 +10,7 @@ your customers type in Arabic. Forms built for other countries get all three wro
 to get them right: the rules, the lists, the field set, and the same address in the field names of the shop and
 payment systems you send it to. JavaScript and Python, no dependencies, one shared test set.
 
-**[Repository](https://github.com/taza-ae/uae-address-kit)** · [Try the form](https://taza-ae.github.io/uae-address-kit/) · [Guide](https://github.com/taza-ae/uae-address-kit/blob/main/GUIDE.md) · [Sources](https://github.com/taza-ae/uae-address-kit/blob/main/SOURCES.md) · [Open the map of Dubai homes](https://taza.ae/)
+**[Repository](https://github.com/taza-ae/uae-address-kit)** · [Try the form](https://taza-ae.github.io/uae-address-kit/) · [Guide](https://github.com/taza-ae/uae-address-kit/blob/main/GUIDE.md) · [Sources](https://github.com/taza-ae/uae-address-kit/blob/main/SOURCES.md) · [Open the map of Dubai homes](https://taza.ae/?utm_source=pypi&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=readme)
 
 ```bash
 pip install uae-address-kit
@@ -132,7 +132,7 @@ what the form asks, in two languages, and what each checkout system must be sent
   and Arabic, sent to one id
 - [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
   place names written in Arabic and in English
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=pypi&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 ## How to credit
 

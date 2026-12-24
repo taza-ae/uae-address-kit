@@ -104,11 +104,12 @@ def page(language):
     parts = [cover.rstrip(), "",
              "# uae-address-kit: UAE addresses for checkout and sign-up forms, in %s" % ("JavaScript" if npm else "Python"), "",
              intro, "",
-             "**[Repository](%s)** · [Try the form](https://taza-ae.github.io/uae-address-kit/) · [Guide](GUIDE.md) · [Sources](SOURCES.md) · [Open the map of Dubai homes](https://taza.ae/)" % HOME,
+             "**[Repository](%s)** · [Try the form](https://taza-ae.github.io/uae-address-kit/) · [Guide](GUIDE.md) · [Sources](SOURCES.md) · [Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=readme)" % HOME,
              "", install, "", needs + " " + twin + ", with the same functions and the same answers.", "", USE[language], "",
              section(full, "Three things forms get wrong"), systems(), section(full, "How it was checked"), section(full, "FAQ"),
              section(full, "More open data from Taza"), section(full, "How to credit")]
-    return absolute("\n".join(parts)).rstrip() + "\n"
+    return absolute("\n".join(parts)).replace(
+        "utm_source=github&", "utm_source=%s&" % ("npm" if npm else "pypi")).rstrip() + "\n"
 
 
 def problems():

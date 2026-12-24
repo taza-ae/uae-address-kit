@@ -4,6 +4,8 @@
 
 # uae-address-kit: UAE addresses for checkout and sign-up forms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604617.svg)](https://doi.org/10.5281/zenodo.25604617)
+
 Emirate and area lists, postal code, phone and address validation for a UAE checkout form, in English and Arabic.
 The United Arab Emirates has no national postal codes, most deliveries go to a building in a named area, and half of
 your customers type in Arabic. Forms built for other countries get all three wrong. This kit is what a form needs
@@ -35,6 +37,8 @@ result = validate_address({"recipient": "سارة أحمد", "phone": "٠٥٠ ١
 result["valid"], result["address"]["phone"], result["address"]["emirate"]   # (True, '+971501234567', 'AE-SH')
 format_address(result["address"], lang="ar")   # ['سارة أحمد', 'برج النخيل', 'المجاز', 'الشارقة', 'الإمارات العربية المتحدة']
 ```
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604617)
 
 ## Three things forms get wrong
 
@@ -199,13 +203,15 @@ Apps, websites, AI products and articles that use this kit: please show this lin
 
 > Source: Taza (https://taza.ae), uae-address-kit
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604617
+
 Code is under the [MIT licence](LICENSE); the guide and other texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 The area lists carry the terms of the bodies that published them: [`SOURCES.md`](SOURCES.md) and [`NOTICE`](NOTICE)
 give the credit line each one asks for.
 
 ## How to cite
 
-> Taza, "uae-address-kit: UAE addresses for checkout and sign-up forms", https://github.com/taza-ae/uae-address-kit.
+> Taza, "uae-address-kit: UAE addresses for checkout and sign-up forms", https://github.com/taza-ae/uae-address-kit, https://doi.org/10.5281/zenodo.25604617.
 
 The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button gives it in APA
 and BibTeX.

@@ -179,12 +179,17 @@ formats use Google's libaddressinput data or commerceguys/addressing. For Emirat
 codes use [uae-validators](https://github.com/taza-ae/uae-validators). This kit is the layer on top for one country:
 what the form asks, in two languages, and what each checkout system must be sent.
 
-## Related work by Taza
+## More open data from Taza
 
-- [uae-validators](https://github.com/taza-ae/uae-validators): Emirates ID, tax registration numbers, IBANs, phones, plate codes, with the official source of each rule.
-- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline.
-- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): Dubai's official communities with the names people use for them. The Dubai list here comes from it.
-- [taza.ae](https://taza.ae/): a free map of Dubai homes with sale prices and rents.
+- [UAE validators](https://github.com/taza-ae/uae-validators): checks for Emirates ID, tax, IBAN, phone and plate
+  numbers, each rule with its source, for JavaScript and Python
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
+- [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
+  place names written in Arabic and in English
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 ## How to credit
 

@@ -1,7 +1,7 @@
 // uae-address-kit: what a checkout or sign-up form needs for an address in the UAE.
 // Source: Taza (https://taza.ae), uae-address-kit. MIT licence.
 
-export const VERSION = "1.1.0";
+export const VERSION = "1.1.1";
 
 export { FIELDS, MAX_LENGTH, normalizeAddress, validateAddress, isValidAddress, formatAddress, readPhone, showPhone, readPoBox } from "./address.js";
 export { COUNTRY, emirate, emirates } from "./emirates.js";

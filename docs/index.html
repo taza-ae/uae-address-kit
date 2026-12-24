@@ -243,7 +243,9 @@ function renderForm() {
     for (const name of state.lang === "ar" ? [a.ar, a.also_ar] : [a.en, a.also_en]) {
       if (name && !seen.has(name)) {
         seen.add(name);
-        list.append(el("option", { value: name }));
+        // the abbreviation as a label, so that typing JVC suggests Jumeirah Village Circle
+        const short = name === (a.also_en ?? a.en) && a.short ? a.short.join(", ") : "";
+        list.append(el("option", short ? { value: name, label: short } : { value: name }));
       }
     }
   }

@@ -25,7 +25,7 @@ from .form import form_fields, message, postal_code_note
 from .platforms import PLATFORMS_AS_OF, address_parts, platform, platforms, to_platform
 from .postal import POSTAL_PLACEHOLDER, is_postal_placeholder, postal_code_for, postal_code_to_send
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "COUNTRY", "FIELDS", "MAX_LENGTH", "PLATFORMS_AS_OF", "POSTAL_PLACEHOLDER",

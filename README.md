@@ -4,6 +4,7 @@
 
 # uae-address-kit: UAE addresses for checkout and sign-up forms
 
+Emirate and area lists, postal code, phone and address validation for a UAE checkout form, in English and Arabic.
 The United Arab Emirates has no national postal codes, most deliveries go to a building in a named area, and half of
 your customers type in Arabic. Forms built for other countries get all three wrong. This kit is what a form needs
 to get them right: the rules, the lists, the field set, and the same address in the field names of the shop and
@@ -16,7 +17,7 @@ import { validateAddress, formatAddress, toPlatform } from "uae-address-kit";
 
 const { valid, errors, address } = validateAddress({
   recipient: "Sara Ahmed", phone: "050 123 4567", emirate: "Dubai",
-  area: "jumeirah village circle", building: "Palm View Tower", unit: "Flat 1203", postal_code: "00000",
+  area: "JVC", building: "Palm View Tower", unit: "Flat 1203", postal_code: "00000",
 });
 // valid: true
 // address: { phone: "+971501234567", emirate: "AE-DU", area: "Jumeirah Village Circle", postal_code: "", country: "AE", ... }
@@ -54,7 +55,7 @@ format_address(result["address"], lang="ar")   # ['سارة أحمد', 'برج �
 | Code | [`js/`](js/) (npm `uae-address-kit`), [`python/`](python/) (PyPI `uae-address-kit`) | Normalise, validate, format, and map an address to 12 systems. Same functions and same answers in both. |
 | Form fields | [`data/fields.json`](data/fields.json) | 12 fields with labels, hints, placeholders and error texts in English and Arabic, `autocomplete` tokens, input modes and length limits. |
 | Emirates | [`data/emirates.json`](data/emirates.json) | The seven emirates: ISO 3166-2 code, English and Arabic names, the everyday abbreviation, and 44 more spellings and codes they are found under. |
-| Areas | [`data/areas/`](data/areas/) | 309 area names in English and Arabic for all seven emirates, each row with its official open source: Dubai 232, Abu Dhabi 39, Sharjah 14, Ras Al Khaimah 9, Fujairah 9, Ajman 4, Umm Al Quwain 2. |
+| Areas | [`data/areas/`](data/areas/) | 377 area names in English and Arabic for all seven emirates, each row with its open source: Dubai 300 (232 communities of the official register and 68 names in everyday use, such as Dubai Marina and Deira), Abu Dhabi 39, Sharjah 14, Ras Al Khaimah 9, Fujairah 9, Ajman 4, Umm Al Quwain 2. |
 | Systems | [`data/platforms.json`](data/platforms.json), [`PLATFORMS.md`](PLATFORMS.md) | How 22 shop, payment and address systems treat a UAE address, each read from the system's own code or documentation. |
 | Configurations | [`configs/`](configs/) | A WooCommerce filter for the emirate list, the Magento setting and region rows, the PrestaShop switch, and the Shopify fields. |
 | Schema | [`schema/uae-address.schema.json`](schema/uae-address.schema.json) | JSON Schema (2020-12) of a stored address. CI checks that the schema and the code accept the same addresses. |
@@ -94,7 +95,7 @@ The address that comes back is the one to store:
 |---|---|
 | `emirate` | ISO 3166-2: `AE-AZ` `AE-DU` `AE-SH` `AE-AJ` `AE-UQ` `AE-RK` `AE-FU` |
 | `phone` | E.164: `+971501234567`. A UAE mobile or landline is checked against the national plan; numbers of other countries are kept if they are well formed |
-| `area` | As typed, or the official spelling when the name is in the list for that emirate |
+| `area` | As typed, or put in the list's spelling when the name is on it: `JVC` becomes `Jumeirah Village Circle`, `الكرامه` becomes `الكرامة` |
 | `makani` | `12345 67890` (Dubai's 10-digit building entrance number) |
 | `po_box` | Digits only: `P.O. Box 1234`, `ص.ب ١٢٣٤` and `1234` all become `1234` |
 | `postal_code` | Empty, unless a real one was given |
@@ -107,7 +108,7 @@ The address that comes back is the one to store:
 
 ```js
 formatAddress(address, { lang: "ar", phone: true });
-// ["سارة أحمد", "شقة ١٢٠٣، برج النخيل", "البرشاء الاولى", "مكاني ⁦12345 67890⁩", "دبي", "الإمارات العربية المتحدة", "⁦+971 50 123 4567⁩"]
+// ["سارة أحمد", "شقة ١٢٠٣، برج النخيل", "البرشاء الأولى", "مكاني ⁦12345 67890⁩", "دبي", "الإمارات العربية المتحدة", "⁦+971 50 123 4567⁩"]
 ```
 
 `upper: true` gives the capitals the Universal Postal Union's sheet shows for international mail
@@ -131,8 +132,9 @@ behind each line.
 ```js
 formFields({ lang: "ar", emirate: "AE-DU" });
 // [{ name: "recipient", label: "الاسم الكامل", type: "text", autocomplete: "name", required: true, maxlength: 100 }, ...]
-areas("Sharjah");                  // [{ en, ar }, ...]: every area we have for the emirate
-findArea("البرشاء الأولى", "دبي");   // { en: "Al Barsha First", ar: "البرشاء الاولى", emirate: "AE-DU", matched: "ar" }
+areas("Sharjah");                   // [{ en, ar }, ...]: every area we have for the emirate
+findArea("JLT", "Dubai").name;      // "Jumeirah Lake Towers": also JVC, JVT, JBR, DIFC, DSO, DIP and others
+findArea("al quoz 1", "Dubai").en;  // "Al Goze First": the register's name; .name is "Al Quoz 1", what to print
 ```
 
 The Makani field is offered for Dubai only. The area field is free text with suggestions: official lists do not
@@ -140,7 +142,7 @@ hold every name people use, so a name outside the list is accepted.
 
 ## How it was checked
 
-- **435 shared test cases** in [`tests/vectors.json`](tests/vectors.json), most with an expected
+- **503 shared test cases** in [`tests/vectors.json`](tests/vectors.json), most with an expected
   answer written by hand, the rest stored results of the payload mappers; both packages must return exactly the same.
 - **Same answers:** 16,500 random calls per run, including mixed scripts, odd spacing and direction marks, go through
   the JavaScript and the Python package; the run fails on any difference.
@@ -151,8 +153,8 @@ hold every name people use, so a name outside the list is accepted.
   which is compared with Google's libphonenumber on 21,000 numbers.
 
 Not checked by us: the shop configurations in [`configs/`](configs/) were written against each system's source and
-documentation and were not run on a live shop. The Arabic interface texts were written with care but have not been
-through a professional Arabic editor: corrections are welcome.
+documentation and were not run on a live shop. The Arabic interface texts and the ordinary spelling of the area names
+were written with care but have not been through a professional Arabic editor: corrections are welcome.
 
 ## FAQ
 
@@ -168,7 +170,7 @@ P.O. Boxes. For couriers and shop deliveries, no: they go to the door and call t
 phone matters more than in most countries.
 
 **Why is the area list not complete?** Each emirate publishes what it publishes. Dubai has a full register of 232
-communities; for Ajman and Umm Al Quwain the open federal datasets name only a few places. The list is for
+communities, to which we add 68 names and the abbreviations people really type; for Ajman and Umm Al Quwain the open federal datasets name only a few places. The list is for
 suggestions; the field stays free text.
 
 **Can I use only the data?** Yes. Everything is plain JSON and CSV in [`data/`](data/) with a column dictionary in

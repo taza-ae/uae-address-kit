@@ -20,12 +20,30 @@ One row per place. UTF-8, comma separated, header row.
 
 | Column | Meaning |
 |---|---|
-| `en` | Name in English as the source publishes it |
-| `ar` | Name in Arabic as the source publishes it; empty when the source has none |
+| `en` | Name in English as the source publishes it, capitals put in title case |
+| `ar` | Name in Arabic, in ordinary spelling (`الكرامة`); empty when the source has none |
 | `also_en`, `also_ar` | A better-known name for the same place (Dubai only: the official community "Al Barsha South Fourth" is known as "Jumeirah Village Circle") |
+| `ar_source` | The Arabic as the source prints it, where that differs (`الكرامه`): registers write ه for ة and ى for ي and leave out the hamza. `tools/arabic_spelling.py` holds the rules |
 | `level` | What the source calls it: `municipality`, `region`, `city`, `district`, `community` |
 | `source_name` | Publisher and dataset |
 | `source_url` | Where the row can be checked |
+
+### `data/areas/dubai-common.csv`
+
+Names in everyday use that are not communities of the register: Dubai Marina, Deira, Jumeirah Lake Towers.
+
+| Column | Meaning |
+|---|---|
+| `en`, `ar` | The name in English and Arabic |
+| `spellings` | Other ways people write it, separated by `;` |
+| `short` | Abbreviations, separated by `;` (`JLT`) |
+| `source_name`, `source_url` | Where the name can be checked |
+
+### `data/areas/dubai-spellings.csv`
+
+Other spellings and abbreviations of the communities in `dubai.csv`, by the name in its column `en`. Forms with a
+number ("Al Barsha 1" for "Al Barsha First") are added by `tools/build_data.py`. The build stops when one spelling
+would lead to two places.
 
 ## `data/fields.json`
 

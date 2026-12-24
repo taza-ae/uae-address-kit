@@ -47,6 +47,7 @@ jobs:
       - run: python tools/build_data.py --check
       - run: python tools/make_vectors.py --check
       - run: python tools/make_docs.py --check
+      - run: python tools/make_pages.py --check
       - run: node tools/crosscheck.mjs 1500 | python tools/crosscheck.py
       - run: pip install jsonschema && python tools/check_schema.py
       - run: node examples/checkout.mjs && python examples/checkout.py
@@ -58,7 +59,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install build twine && python -m build python && twine check python/dist/*
+      - run: pip install build twine && python -m build python && twine check --strict python/dist/*
       - uses: actions/setup-node@v4
         with:
           node-version: 22

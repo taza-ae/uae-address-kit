@@ -17,6 +17,9 @@
 - Post goes to P.O. Boxes (1 to 6 digits); couriers go to the door and phone the recipient.
 - Phones: +971, mobiles 5X + 7 digits (X in 0, 2, 3, 4, 5, 6, 8), landlines area code 2, 3, 4, 6, 7 or 9 + 7 digits.
 - In Arabic forms, phone, Makani, P.O. Box and postal code fields stay left to right; free text uses dir="auto".
+- Areas: 377 names in English and Arabic. Common names, spellings and abbreviations are read: JVC is Jumeirah Village
+  Circle, JLT Jumeirah Lake Towers, JBR Jumeirah Beach Residence, "Al Barsha 1" the register's Al Barsha First.
+- Shopify: no zip for the UAE; the neighborhood (area) is required and is kept at the end of address2 after U+2060.
 
 ## Links
 

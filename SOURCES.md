@@ -1,6 +1,6 @@
 # Sources
 
-Every list and rule in this kit, where it comes from, and on what terms. Read on 2026-12-23.
+Every list and rule in this kit, where it comes from, and on what terms. Read on 2026-12-23 and 2026-12-24.
 
 ## Postal codes and address format
 
@@ -31,6 +31,7 @@ Each row of [`data/areas/*.csv`](data/areas/) names its own source in the column
 | Emirate | Rows | Source | Terms | Credit asked |
 |---|---|---|---|---|
 | Dubai | 232 | Dubai Land Department's community list (Dubai open data), through our public [dubai-area-names](https://github.com/taza-ae/dubai-area-names) | Open data; our compilation CC BY 4.0 | Dubai Land Department; Taza |
+| Dubai, names in everyday use | 68 | Dubai Land Department's project registers, through dubai-area-names (38 names); [Wikidata](https://www.wikidata.org/) (30 names, linked one by one). Names, spellings and abbreviations only | as above; Wikidata CC0 | Dubai Land Department; Taza |
 | Abu Dhabi | 39 | Department of Municipalities and Transport, [Abu Dhabi Open Data Platform](https://data.abudhabi/opendata/): 3 municipalities and 36 of the 216 districts | [Abu Dhabi Government Open Data License](https://data.abudhabi/opendata/addata_open_license) | "Contains information licensed under this license." |
 | Sharjah | 14 | Department of Statistics and Community Development, [open data](https://opendataadmin.dscd.ae/), business licences by municipality (9 municipalities, 2 regions); 3 districts from Emirates Post on Bayanat | [DSCD terms of use](https://dscd.ae/en/terms-of-use/): reuse without permission when the source is cited; Bayanat CC BY 4.0 | Department of Statistics and Community Development, Sharjah |
 | Ajman | 4 | Federal datasets on [Bayanat](https://bayanat.ae/): Emirates Post Group, post office locations; General Authority of Islamic Affairs, Endowments and Zakat, campaigns by city | [CC BY 4.0](https://bayanat.ae/en/Copyright) | "Bayanat Portal – UAE Open Data Platform" |
@@ -42,7 +43,10 @@ How the rows were made: place names were taken as published. Post office names h
 "مكتب بريد" removed. Abu Dhabi names published in capitals were set in title case. The choice of 36 Abu
 Dhabi districts out of 216 is ours: the larger communities, as we know them, not a ranking by the source, which has
 the full list.
-Nothing was translated by us: where a source has no Arabic name, the cell is empty.
+Arabic names are printed in ordinary spelling, and the source's own spelling stays in the column `ar_source`: 111 names
+differ, nearly all in a final ه for ة, a final ى for ي, or a missing hamza. A few names that the register transliterates
+are given as Wikidata has them (واحة دبي للسيليكون). Nothing was translated by us: where a source has no Arabic name, the
+cell is empty.
 
 **Looked at and not copied**, because the pages carry no terms that allow reuse: the area pages of u.ae, Ajman
 Statistics Center, Ras Al Khaimah Municipality and Fujairah Statistics Center. They are the places to look for

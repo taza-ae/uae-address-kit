@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "uae-address-kit"
-version = "1.0.0"
+version = "1.1.0"
 description = "What a checkout or sign-up form needs for a UAE address: no postal codes and what to send where one is demanded, emirates and areas in English and Arabic, phone formats, form fields, payloads for shop and payment systems. No dependencies."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -25,11 +25,12 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/taza-ae/uae-address-kit"
+Homepage = "https://taza.ae/"
 Source = "https://github.com/taza-ae/uae-address-kit/tree/main/python"
 Issues = "https://github.com/taza-ae/uae-address-kit/issues"
 Guide = "https://github.com/taza-ae/uae-address-kit/blob/main/GUIDE.md"
-"Dubai home price map" = "https://taza.ae/"
+"Demo form" = "https://taza-ae.github.io/uae-address-kit/"
+Changelog = "https://github.com/taza-ae/uae-address-kit/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

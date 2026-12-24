@@ -138,6 +138,8 @@ Apps, websites, AI products and articles that use this kit: please show this lin
 
 > Source: Taza (https://taza.ae), uae-address-kit
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604617
+
 Code is under the [MIT licence](https://github.com/taza-ae/uae-address-kit/blob/main/LICENSE); the guide and other texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 The area lists carry the terms of the bodies that published them: [`SOURCES.md`](https://github.com/taza-ae/uae-address-kit/blob/main/SOURCES.md) and [`NOTICE`](https://github.com/taza-ae/uae-address-kit/blob/main/NOTICE)
 give the credit line each one asks for.

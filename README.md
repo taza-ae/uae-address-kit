@@ -185,6 +185,12 @@ formats use Google's libaddressinput data or commerceguys/addressing. For Emirat
 codes use [uae-validators](https://github.com/taza-ae/uae-validators). This kit is the layer on top for one country:
 what the form asks, in two languages, and what each checkout system must be sent.
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=uae-address-kit&utm_content=about)**
+
 ## More open data from Taza
 
 - [UAE validators](https://github.com/taza-ae/uae-validators): checks for Emirates ID, tax, IBAN, phone and plate

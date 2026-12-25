@@ -38,7 +38,7 @@ result["valid"], result["address"]["phone"], result["address"]["emirate"]   # (T
 format_address(result["address"], lang="ar")   # ['سارة أحمد', 'برج النخيل', 'المجاز', 'الشارقة', 'الإمارات العربية المتحدة']
 ```
 
-**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604617)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604617) · [npm](https://www.npmjs.com/package/uae-address-kit) · [PyPI](https://pypi.org/project/uae-address-kit/)
 
 ## Three things forms get wrong
 
